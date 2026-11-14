@@ -43,13 +43,10 @@
   </div>
   <div class="nav-bottom">
     <p class="nav-header">webrings</p>
-    <div class="flex-col gaps-2">
-      <div class="nav-webring">
-        <a class="nav-webring-l block-link" href="https://rems-works.neocities.org/" target="_blank" rel="noopener">{"󰁎"}</a>
-        <span class="nav-webring-c block-link">itg</span>
-        <a class="nav-webring-r block-link" href="https://rems-works.neocities.org/" target="_blank" rel="noopener">{"󰁕"}</a>
-      </div>
+    <div class="nav-webring">
+      <a class="nav-webring-prev block-link" href="https://rems-works.neocities.org/" aria-label="Rems">rems</a>
+      <span class="nav-webring-name block-link">itg</span>
+      <a class="nav-webring-next block-link" href="https://rems-works.neocities.org/" aria-label="Rems">rems</a>
     </div>
   </div>
-
 </nav>

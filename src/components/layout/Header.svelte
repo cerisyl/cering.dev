@@ -90,11 +90,14 @@
     </a>
   </div>
   <div class="header-end">
-    <span>󱚻&nbsp;</span>
+    <!-- <span>󱚻&nbsp;</span>
     <span>󰒢&nbsp;</span>
-    <span>{battery}&nbsp;</span>
+    <span>{battery}&nbsp;</span> -->
+    <span>󰖰</span>
+    <span>󱎘</span>
   </div>
   <div class="header-bottom">
+  <p>microbrowser system status :: offline</p>
     <!--
     <p>microbrowser online | select a theme</p>
     <p>theme</p>

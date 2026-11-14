@@ -12,23 +12,18 @@
   <img src="/img/overlays/texture.webp" alt="">
 </div>
 
-<Header/>
-<main class="main">
-  <Sidebar/>
-  <div class="main-inner">
-    <div class="content">
-      <p class="content-outer" aria-hidden="true">
-        <span>⌜</span>
-        <span>⌝</span>
-      </p>
-      <div class="content-inner">
-        {@render children()}
+<main>
+  <div class="wrapper">
+    <div class="window">
+      <Header/>
+      <Sidebar/>
+      <div class="content">
+        <div class="content-border"></div>
+        <div class="content-inner">
+          {@render children()}
+        </div>
       </div>
-      <p class="content-outer" aria-hidden="true">
-        <span>⌞</span>
-        <span>⌟</span>
-      </p>
+      <Footer/>
     </div>
-    <Footer/>
   </div>
 </main>

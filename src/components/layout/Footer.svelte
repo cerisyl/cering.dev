@@ -34,7 +34,9 @@
     {/each}
   </div>
   <div class="footer-inner">
-    <!-- <img class="footer-8831" src="/img/88x31/nixos.gif" alt="Powered by NixOS"> -->
+    <a class="footer-8831 block-link" href="/">
+      <img src="/img/88x31/ceri.gif" alt="cering.dev">
+    </a>
     <p class="footer-text">
       <b>© {new Date().getFullYear()} cering.dev</b>
       <span class="footer-shouts">all rights reserved</span>

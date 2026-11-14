@@ -26,22 +26,28 @@
 @require './pages/website'
 
 html
-  scrollbar-color neutral-1 lite
-  scrollbar-width thin
 body
+  width 100%
+  overflow hidden
+  background-color #3b6ea5
+main
+  flex()
+  padding 48px
+.window
+  max-width 980px
+  height calc(100dvh - 48px * 2)
   background-color lite
-  max-width 990px
-  // flex(row, nowrap, center) //resume
-.main
-  overflow-x visible
-  flex(row, nowrap, start, stretch)
-  min-height 100vh
-  min-height calc(100dvh - 72px)
-  border-right 1px solid lite-color
+  overflow hidden
+  display grid
+  grid-template-rows 70px auto 70px
+  grid-template-columns 190px 790px
+  outline 6px solid accent
+  border-radius 8px
+  box-shadow 8px 8px 16px 4px dark
   &-inner
     flex(column, nowrap, start, stretch)
     border-top 4px solid lite
-  &.raw .main-inner
+  &.raw .window-inner
     border-top none
 .raw
   border none !important
@@ -100,27 +106,44 @@ img
   user-select none
 
 .content
-  padding 12px
-  min-height calc(100dvh - 72px - 70px)
-  width 777px
+  grid(1,1, 1,1)
+  border-top 3px solid dark
+  width 790px
+  height calc(100% + 35px)
+  overflow-y scroll
+  scrollbar-color neutral-1 lite
+  scrollbar-width thin
+  &-border
+    position fixed
+    height calc(100dvh - (48px + 6px + 70px) * 2)
+    width 3px
+    background-image linear-gradient(180deg, dark 0%, dark 40%, lite 100%)
   &-inner
-    margin -16px 0
-    padding 12px
-  &-outer
-    flex(row, nowrap, space-between)
-    mono(14px, neutral-2, 200)
-    margin 0
-    user-select none
+    padding 12px 20px
+    padding-bottom calc(35px + 12px)
+    &::before, &::after
+      display block
+      mono(14px, neutral-2, 200)
+      text-align-last justify
+      text-justify inter-character
+      user-select none
+      width calc(100% + 24px)
+      margin-left -12px
+    &::before
+      content "⌜⌝"
+      margin-bottom -4px
+    &::after
+      content "⌞⌟"
 
 .overlays img
-  z-index 10
+  z-index 100
   position fixed
   overflow hidden
   opacity 0.05
   mix-blend-mode overlay
   pointer-events none
   image-rendering pixelated
-  width 1520px
+  width 100%
 
 .center
   text-align center

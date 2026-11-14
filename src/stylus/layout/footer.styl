@@ -1,6 +1,7 @@
 fsize = 70px
 
 .footer
+  grid(1,2, 2,1)
   z-index 20
   flex(row, nowrap, flex-end, center)
   padding 8px 16px
@@ -8,10 +9,9 @@ fsize = 70px
   position sticky
   height fsize * 0.5 + 1px
   margin-top fsize * 0.5 + 1px
-  width 100%
   user-select none
   bottom 0
-  filter drop-shadow(0px -4px 0 lite);
+  filter drop-shadow(0px -2px 0 lite);
   &-inner
     flex(row, nowrap, left, center, 12px)
     background-color accent
@@ -33,6 +33,12 @@ fsize = 70px
     letter-spacing 2px
     margin-left 1px
     margin-top 2px
+  &-8831
+    outline 1px solid #44356e
+    border-radius 1px
+    line-height 0
+    &:hover
+      filter brightness(110%) saturate(150%)
 
 .socials
   flex(row, nowrap, center, center, gap: 2px)

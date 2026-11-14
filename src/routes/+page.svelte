@@ -37,8 +37,6 @@
   </div>
 </div>
 
-<GreebleExs/>
-
 <!-- <div class="double">
   <div class="double-left">
     <h2>weekly thoughts</h2>

@@ -6,6 +6,10 @@ flex(dir=row, wrapping=nowrap, align=center, x-align=stretch, gap=0)
   align-items x-align
   gap gap
 
+grid(x=1, y=1, w=1, h=1)
+  grid-row "%s / span %s" % (y + 1) h
+  grid-column "%s / span %s" % (x + 1) w
+
 // Motion
 cube-out = "cubic-bezier(0.33,1,0.68,1)"
 animate(props, duration=0.25s, ease=cube-out)

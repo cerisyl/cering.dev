@@ -1,8 +1,8 @@
-.main-inner:has(.aster)
+.content-inner:has(.aster)
   background url("/img/overlays/aster.png")
-
-.content:has(.aster) .content-outer
-  color aster
+.content-inner:has(.aster)
+  &::before, &::after
+    color aster
 
 .aster
   position relative

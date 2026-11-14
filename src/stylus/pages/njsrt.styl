@@ -1,8 +1,8 @@
-.main-inner:has(.njsrt)
+.content:has(.njsrt)
   background url("/img/overlays/njsrt.png")
-
-.content:has(.njsrt) .content-outer
-  color njsrt
+.content-inner:has(.njsrt)
+  &::before, &::after
+    color njsrt
 
 .njsrt
   position relative

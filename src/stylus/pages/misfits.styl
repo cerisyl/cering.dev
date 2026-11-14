@@ -1,8 +1,8 @@
-.main-inner:has(.misfits)
+.content:has(.misfits)
   background url("/img/overlays/misfits.png")
-
-.content:has(.misfits) .content-outer
-  color misfits
+.content-inner:has(.misfits)
+  &::before, &::after
+    color misfits
 
 .misfits
   position relative
