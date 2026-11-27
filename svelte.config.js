@@ -9,7 +9,7 @@ const config = {
 			pages: 'build',
 			assets: 'build',
 			precompress: true,
-			fallback: '200.html',
+			fallback: '404.html',
 		}),
 		paths: {
 			base: process.argv.includes('dev') ? '' : process.env.BASE_PATH
