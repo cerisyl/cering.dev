@@ -1,5 +1,6 @@
 <script lang="js">
   import Graph from './Graph.svelte';
+  import BlockLink from './BlockLink.svelte';
 
   let { pack, song, preferDesc=false } = $props();
 
@@ -127,9 +128,9 @@
     {/if} -->
   </div>
   {#if song.songType >= 1}
-    <a class="chart-mix block-link" href="mixes">
+    <BlockLink classes={["chart-mix"]} href="/itg/mixes">
       <p class="chart-mix-listen">listen to this!</p>
       <p class="chart-mix-play">►►►</p>
-    </a>
+    </BlockLink>
   {/if}
 </div>

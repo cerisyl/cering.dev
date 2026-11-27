@@ -37,7 +37,6 @@ nav-header()
   &-header
     nav-header()
     margin-bottom 0
-
   &-sublinks
     flex(column, nowrap, start, start)
     z-index 1
@@ -47,44 +46,46 @@ nav-header()
       padding 0 0 1px 4px
       border-radius 2px
       hover-highlight()
-      animate(color, 0.1s)
+      animate(color, 0.1s, expo-out)
       &:hover .nav-chip,
-      &:focus .nav-chip
+      &:focus .nav-chip,
+      &-active .nav-chip,
         color lite
       &:hover .nav-attn,
-      &:focus .nav-attn
+      &:focus .nav-attn,
+      &-active .nav-chip
         color #bdb6de
   &-attn
     mono(10px, accent, 900, italic)
     position relative
     top -4px
     letter-spacing -0.05em
-    animate(color, 0.2s)
+    animate(color, 0.2s, expo-out)
   &-chip
     mono(8px, dark)
     position relative
     top -6px
     margin-right 3px
-    animate(color, 0.1s)
+    animate(color, 0.1s, expo-out)
   &-bottom
     width 100%
   &-webring
     width 100%
-    flex(row, nowrap)
+    flex(row, nowrap, center, stretch)
     margin 4px auto 0
     text-align center
     user-select none
     mono(12px, lite, 900)
     &-prev, &-next
       background-color accent
-      width calc(50% - 20px)
       color lite
       hover-color(#9d69ff)
+      padding 0 10px
     &-prev
       clip-path polygon(0px 50%, 6px 100%, 100% 100%, calc(100% - 6px) 50%, 100% 0%, 6px 0%)
     &-next
       clip-path polygon(0% 0%, calc(100% - 6px) 0%, 100% 50%, calc(100% - 6px) 100%, 0% 100%, 6px 50%)
     &-name
-      width 40px
       clip-path polygon(6px 0%, calc(100% - 6px) 0%, 100% 50%, calc(100% - 6px) 100%, 6px 100%, 0px 50%)
       background-color dark
+      flex-grow 1

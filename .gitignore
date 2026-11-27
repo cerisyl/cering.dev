@@ -24,3 +24,8 @@ vite.config.ts.timestamp-*
 
 # Dev
 .dev
+
+# Built files
+static/rss.xml
+src/lib/generated/*
+!src/lib/generated/.gitkeep

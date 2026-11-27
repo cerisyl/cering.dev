@@ -1,0 +1,35 @@
+.content:has(.tree)
+  scrollbar-color neutral dark
+.content-inner:has(.tree)
+  background-color dark
+  min-height 100%
+  &::before, &::after
+    color dark
+
+.tree
+  border-radius 4px
+  user-select none
+  position relative
+  &-start
+    mono(14px, neutral, 900)
+    margin-bottom 3px
+  &-entry
+    mono(14px, neutral, 400)
+    white-space pre-wrap
+    margin-bottom 3px
+  &-green
+    color _green
+  &-owner
+    color _purple
+  &-indent
+    color lite
+
+span.tree-name
+  color accent
+  font-weight 900
+a.tree-name
+  color _blue
+  font-weight 900
+  &:hover
+    background-color _blue
+    color dark

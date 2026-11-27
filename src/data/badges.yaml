@@ -1,0 +1,41 @@
+mine:
+- {badge: mine/dorrie,        alt: Dorrie Now!}
+- {badge: mine/yumegatari,    alt: yumegatari,               url: https://unitkai.bandcamp.com/album/yumegatari}
+
+misc:
+- {badge: misc/billwurtz,     alt: Bill Wurtz,               url: https://billwurtz.com}
+- {badge: misc/blankbanshee,  alt: Blank Banshee,            url: https://blankbanshee.com}
+- {badge: misc/cheezit,       alt: Built eating Cheez-It}
+- {badge: misc/codium,        alt: Made with VSCodium,       url: https://vscodium.com/}
+- {badge: misc/colorclique,   alt: My website is this color, url: https://rice.place/colorclique.html}
+- {badge: misc/eclipse,       alt: Eclipse}
+- {badge: misc/firefox,       alt: Get Firefox,              url: https://firefox.com}
+- {badge: misc/flashpoint,    alt: Get Flashpoint archive,   url: https://flashpointarchive.org}
+- {badge: misc/floorp,        alt: Floorp Now!,              url: https://floorp.app}
+- {badge: misc/foobar,        alt: foobar2000 plays music,   url: https://fooyin.org}
+- {badge: misc/groceries,     alt: groceries,                url: https://groceries-store.bandcamp.com}
+- {badge: misc/keepassxc,     alt: KeePassXC Now!,           url: https://keepassxc.org}
+- {badge: misc/lain,          alt: an animation of Lain Iwakura}
+- {badge: misc/lain2,         alt: another animation of Lain Iwakura looking into static}
+- {badge: misc/lycos,         alt: Lycos}
+- {badge: misc/madoka,        alt: a slideshow of characters from Puella Magi Madoka Magica}
+- {badge: misc/magdalenabay,  alt: The New Imaginal Disk,    url: https://imaginaldisk.world}
+- {badge: misc/miniclip,      alt: "miniclip: free games and shows"}
+- {badge: misc/miku,          alt: this site is Miku approved}
+- {badge: misc/musicmatch,    alt: MusicMatch Jukebox free download}
+- {badge: misc/nerv,          alt: Nerv}
+- {badge: misc/nitrome,       alt: Nitrome,                  url: https://nitrome.com}
+- {badge: misc/nixos,         alt: Powered by NixOS,         url: https://nixos.org}
+- {badge: misc/notitg,        alt: NotITG,                   url: https://noti.tg}
+- {badge: misc/office97,      alt: "Microsoft Office 97: it's here!"}
+- {badge: misc/pokemon,       alt: Pokemon}
+- {badge: misc/queercoded,    alt: you're telling me a queer coded this}
+- {badge: misc/realarcade,    alt: realArcade}
+- {badge: misc/shockwave,     alt: Get Macromedia Shockwave Player}
+- {badge: misc/steam,         alt: Play with Steam,          url: https://steamcommunity.com/id/cering}
+- {badge: misc/svelte,        alt: built with Svelte,        url: https://svelte.dev}
+- {badge: misc/trans,         alt: a trans pride flag}
+- {badge: misc/wii,           alt: Wii}
+- {badge: misc/wmp,           alt: Windows Media Player}
+- {badge: misc/xp,            alt: Microsoft Windows XP}
+- {badge: misc/xp-window,     alt: a Windows XP window}

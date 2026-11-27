@@ -1,0 +1,38 @@
+# some fields in this file are automatically populated at build time:
+# channel.copyright                   ${new Date().getFullYear()} ceri enn
+# channel.lastBuildDate               build date
+# channel.item[n].author              cering@cering.dev (ceri enn)
+# channel.item[n].guid.isPermaLink    false
+
+---
+title:          cering.dev
+link:           https://cering.dev
+atom:link:
+  "@_href":     https://cering.dev/rss.xml
+  "@_rel":      self
+  "@_type":     application/rss+xml
+description:    "updates from CERiNG, your digital angel: blog posts, itg, projects, and more"
+language:       en
+webMaster:      cering@cering.dev (ceri enn)
+managingEditor: cering@cering.dev (ceri enn)
+generator:      buildFeed.js
+ttl:            60
+image:
+  url:    https://cering.dev/img/favicon.png
+  title:  cering.dev
+  link:   https://cering.dev
+  width:  64
+  height: 64
+item:
+  - title:        new pages!!
+    link:         https://cering.dev/about
+    pubDate:      Fri, 27 Nov 2026 17:00:00 CST
+    version:      v2.1
+    description:  couple new things for the end of this month! i added a few more pages, mainly an <a href="https://cering.dev/about">about page</a>, where i talk a about formative multimedia and my path to where i am today! i also added a <a href="https://cering.dev/friends">friends page</a>, which has links to some of my mutuals, other websites i enjoy, and a bunch of 88x31 buttons! oh, yeah, i guess i have my own one of those now, too!
+    ceri:tags:    site
+  - title:        CERiSTREAMS 2 out + new design!
+    link:         https://cering.dev/itg/streams2
+    pubDate:      Sun, 25 Oct 2026 13:30:00 CDT
+    version:      v2.0
+    description:  <b>CERiSTREAMS 2 is out now!</b> the pack includes 25 new songs in the series with full difficulties, and 3 new original marathon-length mixes. also, the cering.dev website has gotten a design refresh, along with this fancy RSS feed! it's only about 60% of the way there at this point, so expect to see some smaller developments in the coming weeks!
+    ceri:tags:    itg, site

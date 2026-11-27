@@ -1,10 +1,7 @@
 <script lang="js">
 	import Meta from 'components/layout/Meta.svelte';
-	import GreebleLine from 'components/greebles/Line.svelte';
-	import GreebleExs from 'components/greebles/Exs.svelte';
-	import GreebleText from 'components/greebles/Text.svelte';
-	import GreebleBlock from 'components/greebles/Block.svelte';
 	import Action from 'components/Action.svelte';
+	import Link from 'components/text/Link.svelte';
 </script>
 
 <svelte:head>
@@ -22,14 +19,13 @@
 		</div>
 		<div class="double-right">
 			<div class="actions-side">
-				<Action link="https://github.com/cerisyl/mod-releases/raw/main/packs/Misfits%20in%20the%20Prairie.zip" text="download" icon=""/>
-				<Action link="https://www.dropbox.com/scl/fi/fr07tx5ukekfzuvzp3l52/Misfits-in-the-Prairie.zip?rlkey=iedxx67y3rb3q36ftau62pl5r&st=gnezj2im&dl=1" text="mirror 1" icon=""/>
-				<Action link="https://drive.google.com/file/d/12TklBQUOF30aQY6HnujQZS3j1PyU-xDJ/view?usp=sharing" text="mirror 2" icon=""/>
+				<Action href="https://github.com/cerisyl/mod-releases/raw/main/packs/Misfits%20in%20the%20Prairie.zip" text="download" icon=""/>
+				<Action href="https://www.dropbox.com/scl/fi/fr07tx5ukekfzuvzp3l52/Misfits-in-the-Prairie.zip?rlkey=iedxx67y3rb3q36ftau62pl5r&st=gnezj2im&dl=1" text="mirror 1" icon=""/>
+				<Action href="https://drive.google.com/file/d/12TklBQUOF30aQY6HnujQZS3j1PyU-xDJ/view?usp=sharing" text="mirror 2" icon=""/>
 			</div>
 			<p class="misfits-text right spacer0">premiered <b>24 Nov 2019</b></p>
 			<p class="misfits-text right spacer0">released <b>11 Jan 2020</b></p>
-			<p class="right"><span class="comment">requires <a class="external" href="https://www.noti.tg/" target="_blank" rel="noopener" >NotITG v3.1+</a></span></p>
-
+			<p class="right"><span class="comment">requires <Link external href="https://www.noti.tg/">NotITG v3.1+</Link></span></p>
 		</div>
 	</div>
 
@@ -55,25 +51,25 @@
 		<div class="credits-section">
 			<p>CERiNG</p>
 		</div>
-
+ 
 		<h3>programming & steps</h3>
 		<div class="credits-section">
-      <p><a class="external" href="https://soraeee.bsky.social" target="_blank" rel="noopener">Andrew “sorae” V.</a></p>
-      <p><a class="external" href="https://drazilspirits.nekoweb.org" target="_blank" rel="noopener">drazilspirits</a></p>
-      <p><a class="external" href="https://youtube.com/kaypooma" target="_blank" rel="noopener">kaypooma</a></p>
+      <p><Link external href="https://soraeee.bsky.social">Andrew “sorae” V.</Link></p>
+      <p><Link external href="https://drazilspirits.nekoweb.org">drazilspirits</Link></p>
+      <p><Link external href="https://youtube.com/kaypooma">kaypooma</Link></p>
       <p>CERiNG</p>
-      <p><a class="external" href="https://bsky.app/profile/tetaes.tacs.cafe" target="_blank" rel="noopener">Techathat “Tetaes” Sakulsak</a></p>
+      <p><Link external href="https://bsky.app/profile/tetaes.tacs.cafe">Techathat “Tetaes” Sakulsak</Link></p>
 		</div>
 
 		<h3>art lead & storyboard</h3>
 		<div class="credits-section">
-      <p><a class="external" href="https://x.com/starrymarii" target="_blank" rel="noopener">starrymarii</a></p>
+      <p><Link external href="https://x.com/starrymarii">starrymarii</Link></p>
 		</div>
 
 		<h3>additional art</h3>
 		<div class="credits-section">
       <p>Mars</p>
-      <p><a class="external" href="https://taronuke.net" target="_blank" rel="noopener">Alan “TaroNuke” James</a></p>
+      <p><Link external href="https://taronuke.net">Alan “TaroNuke” James</Link></p>
       <p>Techathat “Tetaes” Sakulsak</p>
       <p>drazilspirits</p>
       <p>electricnil</p>
@@ -81,7 +77,7 @@
 
 		<h3>voice talent</h3>
 		<div class="credits-section">
-			<p><span class="credits-spacer"><a class="external" href="https://abicadabriva.bsky.social" target="_blank" rel="noopener">Abigail Adair</a></span>Talis</p>
+			<p><span class="credits-spacer"><Link external href="https://abicadabriva.bsky.social">Abigail Adair</Link></span>Talis</p>
 			<p><span class="credits-spacer">drazilspirits</span>DJ Sp3ct3r</p>
 			<p><span class="credits-spacer">Techathat “Tetaes” Sakulsak</span>Tachet Ilkiv</p>
 			<p><span class="credits-spacer">Mars</span>Lin Liozhi</p>
@@ -90,11 +86,9 @@
 
 		<h3>special thanks</h3>
 		<div class="credits-section">
-			<p><span class="credits-spacer"><a class="external" href="https://https://www.youtube.com/cosmiclaer" target="_blank" rel="noopener">Nil “CosmicLAER” Dowdle</a></span>inspiration, Talis design</p>
-			<p><span class="credits-spacer">TaroNuke & <a class="external" href="https://www.youtube.com/halcyoniix" target="_blank" rel="noopener">halcyoniix</a></span>theme debugging</p>
-			<p><span class="credits-spacer"><a class="external" href="https://kuut.xyz" target="_blank" rel="noopener">Kuut</a> & <a class="external" href="https://puuro.bsky.social" target="_blank" rel="noopener">Puuro</a></span>3D modeling work</p>
+			<p><span class="credits-spacer"><Link external href="https://www.youtube.com/cosmiclaer">Nil “CosmicLAER” Dowdle</Link></span>inspiration, Talis design</p>
+			<p><span class="credits-spacer">TaroNuke & <Link external href="https://www.youtube.com/halcyoniix">halcyoniix</Link></span>theme debugging</p>
+			<p><span class="credits-spacer"><Link external href="https://kuut.xyz">Kuut</Link> & <Link external href="https://puuro.bsky.social">Puuro</Link></span>3D modeling work</p>
 		</div>
 	</div>
-
-
 </div>

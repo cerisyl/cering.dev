@@ -8,7 +8,6 @@
       case "ArrowRight":  index = index < count-1 ? index+1 : 0 ; break;
     };
   };
-
 </script>
 
 <svelte:window on:keydown|preventDefault={onKeyDown} />

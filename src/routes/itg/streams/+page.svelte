@@ -69,9 +69,9 @@
 </div>
 
 <div class="spacer2x gaps-32">
-  <Action link="https://github.com/cerisyl/itg-releases/raw/main/packs/CERiSTREAMS.zip" text="download" icon=""/>
-  <Action link="https://www.dropbox.com/scl/fi/7ki7xgio8c2ssip3fopzx/CERiSTREAMS.zip?rlkey=q57adb68uzszqyvem49aobiw2&e=1&st=bpy4jmdy&dl=1" text="mirror 1" icon=""/>
-  <Action link="https://drive.google.com/file/d/1u2wyB-pdXf-_R02abaloYYKUL9kwvmdQ/view?usp=sharing" text="mirror 2" icon=""/>
+  <Action href="https://github.com/cerisyl/itg-releases/raw/main/packs/CERiSTREAMS.zip" text="download" icon=""/>
+  <Action href="https://www.dropbox.com/scl/fi/7ki7xgio8c2ssip3fopzx/CERiSTREAMS.zip?rlkey=q57adb68uzszqyvem49aobiw2&e=1&st=bpy4jmdy&dl=1" text="mirror 1" icon=""/>
+  <Action href="https://drive.google.com/file/d/1u2wyB-pdXf-_R02abaloYYKUL9kwvmdQ/view?usp=sharing" text="mirror 2" icon=""/>
 </div>
 
 <div class="double spacer">

@@ -59,7 +59,7 @@
 <svelte:window on:keydown|preventDefault={onKeyDown} />
 
 <svelte:head>
-  <Meta title="graphics" desc='graphic design work by cering'/>
+  <Meta title="graphics" desc='graphic design work by CERiNG'/>
 </svelte:head>
 
 <GreebleBlock text="gfx"/>
@@ -70,7 +70,7 @@
 
 <Masonry items={images} gridGap={'16px'} colWidth={'calc(33% - 16px * 3/4)'} bind:refreshLayout={refreshLayout}>
   {#each images as image, i}
-    <button href="/" class="masonry-object block-link" onclick={() => {createModal(i)}}>
+    <button href="/" class="masonry-object" onclick={() => {createModal(i)}}>
 			<img class="masonry-img" src={`/img/graphics/lq/${image.preview}.webp`} alt={image.alt} onload={refreshLayout}/>
 			<div class="masonry-info">
 				<p class="masonry-info-main"><span class="masonry-info-title">{image.title}</span> ({image.year})</p>
@@ -82,7 +82,7 @@
 
 <!-- <div class="actions-right">
 	<p class="large spacer0">like what you see?</p>
-	<Action link="/commissions" text="commissions" icon="" external={false}/>
+	<Action href="/commissions" text="commissions" icon="" external={false}/>
 </div> -->
 
 <ImageModal {images} bind:index={modalIndex} bind:hidden={hideModal}/>

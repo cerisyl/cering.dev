@@ -1,6 +1,8 @@
 <script>
   let { title, artist, genre, srcRule, pack, packLink, artistOnly, songs } = $props();
-  
+	import Link from 'components/text/Link.svelte';
+  import { audio, playSound } from "src/routes/sfx.svelte";
+
   let mixSrc = title;
   if (srcRule) {
     const srcReplace = srcRule.in.match(/^\/.+\/$/)
@@ -16,7 +18,7 @@
       <div class="mix-title">
         <h3 class="spacer0">{title}</h3>
         {#if pack && packLink}
-          <p class="mix-pack">from <a href={packLink} target="_blank" rel="noopener">{pack}</a></p>
+          <p class="mix-pack">from <Link href={packLink}>{pack}</Link></p>
         {:else if pack}
           <p class="mix-pack">from {pack}</p>
         {/if}
@@ -30,7 +32,7 @@
     <audio class="mix-audio" controls>
       <source src={`/media/mixes/${mixSrc}.mp3`} type="audio/mpeg"/>
     </audio>
-    <a class="mix-download block-link" href={`/media/mixes/${mixSrc}.mp3`} target="_blank" download></a>
+    <a class="mix-download block-link" href={`/media/mixes/${mixSrc}.mp3`} download onclick={() => playSound(audio.click)} ></a>
   </div>
   <div class="mix-contents">
     {#each songs as song}

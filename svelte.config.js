@@ -9,8 +9,7 @@ const config = {
 			pages: 'build',
 			assets: 'build',
 			precompress: true,
-			strict: false,
-			fallback: '404.html'
+			fallback: 'index.html'
 		})
 	}
 };

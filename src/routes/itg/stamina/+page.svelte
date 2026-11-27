@@ -2,6 +2,7 @@
 	import Meta from 'components/layout/Meta.svelte';
 	import GreebleBlock from 'components/greebles/Block.svelte';
   import ChartSmall from 'components/ChartSmall.svelte';
+  import BlockLink from "components/BlockLink.svelte";
 
   const data = [
     //{bn:"", title:"", pack:"", contrib:"", link:""},
@@ -33,13 +34,13 @@
 <div class="strips">
   <div class="home-heroes-main">
     <p>featured release</p>
-    <a href="/itg/streams2" class="hero-withside block-link">
+    <BlockLink classes={["hero-withside"]} href="/itg/streams2">
       <img src="/img/hero/streams2.png" alt="CERiSTREAMS 2">
-    </a>
+    </BlockLink>
   </div>
-  <a href="/itg/streams" class="strip block-link">
+  <BlockLink classes={["strip"]} href="/itg/streams">
     <img src="/img/itg/streams1.png" alt="CERiSTREAMS">
-  </a>
+  </BlockLink>
 </div>
 
 <h2>singles / collabs</h2>

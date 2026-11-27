@@ -59,19 +59,19 @@
 </script>
 
 <svelte:head>
-  <Meta title="Omega Dimension" desc='an tech-oriented ITG minipack featuring music from the Omega Dimension series'/>
+  <Meta title="Omega Dimension" desc='a tech-oriented ITG minipack featuring music from the Omega Dimension series'/>
 </svelte:head>
 
-<GreebleBlock noMargin text="Ω dimension"/>
+<GreebleBlock text="Ω dimension"/>
 
 <div class="spacer center">
   <enhanced:img class="itg-logo" src={PackLogo} alt="Omega Dimension"/>
 </div>
 
 <div class="spacer2x gaps-32">
-  <Action link="https://github.com/cerisyl/itg-releases/raw/main/packs/Xronial%20Xyzygy.zip" text="download" icon=""/>
-  <Action link="https://www.dropbox.com/scl/fi/5aco98wxx6lgm8x2eldxq/Omega-Dimension.zip?rlkey=5iwc2pqy235ud35b9tso6bfbz&st=fkn56dn8&dl=1" text="mirror 1" icon=""/>
-  <Action link="https://drive.google.com/file/d/1-PPFC8sLUhk11Cb7SzOAGe86OocFVMQ0/view?usp=sharing" text="mirror 2" icon=""/>
+  <Action href="https://github.com/cerisyl/itg-releases/raw/main/packs/Xronial%20Xyzygy.zip" text="download" icon=""/>
+  <Action href="https://www.dropbox.com/scl/fi/5aco98wxx6lgm8x2eldxq/Omega-Dimension.zip?rlkey=5iwc2pqy235ud35b9tso6bfbz&st=fkn56dn8&dl=1" text="mirror 1" icon=""/>
+  <Action href="https://drive.google.com/file/d/1-PPFC8sLUhk11Cb7SzOAGe86OocFVMQ0/view?usp=sharing" text="mirror 2" icon=""/>
 </div>
 
 <div class="double spacer">

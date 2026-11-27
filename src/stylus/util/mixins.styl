@@ -11,7 +11,10 @@ grid(x=1, y=1, w=1, h=1)
   grid-column "%s / span %s" % (x + 1) w
 
 // Motion
-cube-out = "cubic-bezier(0.33,1,0.68,1)"
+cube-out    = "cubic-bezier(0.33,1,0.68,1)"
+expo-out    = "cubic-bezier(0.190, 1.000, 0.220, 1.000)"
+sine-inout  = "cubic-bezier(0.445, 0.050, 0.550, 0.950)"
+sine-outin  = "cubic-bezier(0.050, 0.445, 0.950, 0.550)"
 animate(props, duration=0.25s, ease=cube-out)
   strout = ''
   for prop, i in props
@@ -35,7 +38,7 @@ underline(col=lite, h=1px, b=1px, w=100%)
     background-color col
     visibility hidden
     animate(all, 0.2s)
-  &:hover, &:focus
+  &:hover
     &::before
       visibility visible
       width w
@@ -69,10 +72,10 @@ hover-highlight(col=accent)
     bottom 1px
     left 0px
     background-color col
-    animate(width, 0.2s)
-    border-radius 4px
+    animate(width, 0.2s, expo-out)
+    border-radius 2px
     z-index -1
-  &:hover
+  &:hover, &:focus
     color lite
     &::before
       width 100%
@@ -96,11 +99,9 @@ hover-colors(bgCol, fgCol)
     background-color bgCol
     color fgCol
 
-hover-svg(col)
-  svg
-    animate(fill)
-  &:hover svg svg
-    fill col
+hover-filter(brite=110%, sat=150%)
+  &:hover
+    filter brightness(brite) saturate(sat)
 
 // Breakpoints
 tablet()

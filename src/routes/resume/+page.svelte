@@ -2,6 +2,7 @@
 	import Meta from 'components/layout/Meta.svelte';
 	import GreebleBlock from 'components/greebles/Block.svelte';
   import Action from 'components/Action.svelte'
+	import Link from 'components/text/Link.svelte';
   import data from 'src/data/resume.yaml';
   import { onMount } from 'svelte';
   import { page } from '$app/state';
@@ -12,7 +13,7 @@
     }).split(" ").join(". ").toLowerCase();
   }
 
-  const updateDate = new Date(__BUILD_DATE__).toLocaleDateString("en-GB", {
+  const updateDate = new Date(__BUILD_TIME__).toLocaleDateString("en-GB", {
     day: "numeric", month: "long", year: "numeric"
   }).toLowerCase();
 
@@ -58,11 +59,11 @@
 
 <GreebleBlock text="resume"/>
 
-<h1 class="resume-h1">Spencer Gunning</h1>
+<h1 class="resume-h1">ceri enn</h1>
 <p class="resume-sub">multidisciplinary it specialist, programmer, and designer with nearly a decade of experience.</p>
 {#key hash}
   <div class="resume-top-links" id="resume-links">
-    <Action link="/docs/SpencerGunning-Resume_20260920-{hash}.pdf" text="download" icon=""/>
+    <Action href="/docs/SpencerGunning-Resume_20260920-{hash}.pdf" text="download" icon=""/>
   </div>
 
   <div class="resume">
@@ -70,8 +71,8 @@
       <div class="resume-l-group">
         <h2 class="resume-h2">contact</h2>
         <div class="resume-l-section">
-          <p><a href="https://cering.dev">cering.dev</a></p>
-          <p><a class="no-bold" href="mailto:cering@cering.dev">cering@cering.dev</a></p><br/>
+          <p><Link href="https://cering.dev">cering.dev</Link></p>
+          <p><Link classes={["no-bold"]} href="mailto:cering@cering.dev">cering@cering.dev</Link></p><br/>
           <p><b>Champaign, IL</b></p>
           <p>61821</p>
         </div>
@@ -126,7 +127,7 @@
         <div class="resume-r-section">
           <p class="resume-date">{parseDate(project.dates[0])} &ndash; {project.dates.length > 1 ? parseDate(project.dates[1]) : "present"}</p>
           <h3 class="resume-r-h3">{project.title}</h3>
-          <p><a class="comment-link external" href={project.href}>{project.href}</a></p>
+          <p><Link external classes={["comment-link"]} href={project.href}>{project.href}</Link></p>
           <ul>
           {#each project.detail as detail}
             <li>{@html detail.text}</li>

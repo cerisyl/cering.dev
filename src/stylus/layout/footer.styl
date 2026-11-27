@@ -6,16 +6,24 @@ fsize = 70px
   flex(row, nowrap, flex-end, center)
   padding 8px 16px
   background-color accent
-  position sticky
+  position relative
   height fsize * 0.5 + 1px
   margin-top fsize * 0.5 + 1px
   user-select none
   bottom 0
-  filter drop-shadow(0px -2px 0 lite);
+  &-bg
+    position absolute
+    width 100%
+    height fsize
+    left 0
+    bottom 0
+    filter drop-shadow(0px -2px 0 lite)
+    &-inner
+      background-color accent
+      height fsize
+      clip-path path("M 0 70 V 0 H 294.7903 C 303.7097 -0 315.9033 1.9194 326.9678 5.0806 L 414.3549 29.9194 C 425.4194 33.0806 437.6129 35 446.5323 35 H 800 V 70")
   &-inner
     flex(row, nowrap, left, center, 12px)
-    background-color accent
-    clip-path path("M 0 70 V 0 H 294.7903 C 303.7097 -0 315.9033 1.9194 326.9678 5.0806 L 414.3549 29.9194 C 425.4194 33.0806 437.6129 35 446.5323 35 H 800 V 70")
     position absolute
     width 100%
     height fsize
@@ -33,12 +41,17 @@ fsize = 70px
     letter-spacing 2px
     margin-left 1px
     margin-top 2px
+  &-map
+    color lite
+    font-weight 400
+    &::before
+      background-color #c8baf0 !important
   &-8831
-    outline 1px solid #44356e
+    outline 1px solid accent-dark
     border-radius 1px
     line-height 0
-    &:hover
-      filter brightness(110%) saturate(150%)
+    cursor pointer
+    hover-filter()
 
 .socials
   flex(row, nowrap, center, center, gap: 2px)
@@ -52,6 +65,6 @@ fsize = 70px
     fill lite
     border-radius 4px
     padding 4px 5px 4px 5px
-    margin 3px
+    margin 2px
     &:hover
       background mix(accent, dark, 75%)

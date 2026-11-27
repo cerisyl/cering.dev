@@ -185,7 +185,7 @@ projects:
         skill: [git]
 
   - title:  Cardigan
-    href:   https://soraeee.github.io/cardigan/
+    href:   https://soraeee.github.io/cardigan
     dates:  [2023-09-19, 2024-02-05]
     detail:
       - text: collaborate to create a scalable webapp used to run tournaments with 100+ participants

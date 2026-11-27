@@ -59,7 +59,7 @@
 </script>
 
 <svelte:head>
-  <Meta title="CERiSTREAMS" desc="the second entry in CERiNG's mainline stamina series"/>
+  <Meta title="CERiSTREAMS 2" desc="the second entry in CERiNG's mainline stamina series"/>
 </svelte:head>
 
 <GreebleBlock text="stamina :: 02"/>
@@ -69,9 +69,9 @@
 </div>
 
 <div class="spacer2x gaps-32">
-  <Action link="https://github.com/cerisyl/itg-releases/raw/main/packs/CERiSTREAMS%202.zip" text="download" icon=""/>
-  <Action link="https://www.dropbox.com/scl/fi/pp44wh8bvwlj93gh90v3p/CERiSTREAMS-2.zip?rlkey=qnbah1d5bfz0drhlewl2ipagq&st=pmdl7lsx&dl=1" text="mirror 1" icon=""/>
-  <Action link="https://drive.google.com/file/d/1wLlgMQlfS0EpWGl7uLnhcFYcfcZw2FMS/view?usp=sharing" text="mirror 2" icon=""/>
+  <Action href="https://github.com/cerisyl/itg-releases/raw/main/packs/CERiSTREAMS%202.zip" text="download" icon=""/>
+  <Action href="https://www.dropbox.com/scl/fi/pp44wh8bvwlj93gh90v3p/CERiSTREAMS-2.zip?rlkey=qnbah1d5bfz0drhlewl2ipagq&st=pmdl7lsx&dl=1" text="mirror 1" icon=""/>
+  <Action href="https://drive.google.com/file/d/1wLlgMQlfS0EpWGl7uLnhcFYcfcZw2FMS/view?usp=sharing" text="mirror 2" icon=""/>
 </div>
 
 <div class="double spacer">

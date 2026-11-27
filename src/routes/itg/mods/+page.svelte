@@ -1,10 +1,8 @@
 <script lang="js">
 	import Meta from 'components/layout/Meta.svelte';
-	import GreebleLine from 'components/greebles/Line.svelte';
-	import GreebleExs from 'components/greebles/Exs.svelte';
-	import GreebleText from 'components/greebles/Text.svelte';
 	import GreebleBlock from 'components/greebles/Block.svelte';
   import ChartSmall from 'components/ChartSmall.svelte';
+  import BlockLink from "components/BlockLink.svelte";
 
   const data = [
     //{bn:"", title:"", pack:"", contrib:"", link:""},
@@ -33,16 +31,16 @@
 <div class="strips">
   <div class="home-heroes-main">
     <p>featured release</p>
-    <a href="/itg/njsrt" class="hero-withside block-link">
+    <BlockLink classes={["hero-withside"]} href="/itg/njsrt">
       <img src="/img/hero/njsrt.png" alt="New Jersey Sightreading Tournament">
-    </a>
+    </BlockLink>
   </div>
-  <a href="/itg/aster" class="strip block-link">
+  <BlockLink classes={["strip"]} href="/itg/aster">
     <img src="/img/itg/aster.png" alt="Aster's Astral Adventure">
-  </a>
-  <a href="/itg/misfits" class="strip block-link">
+  </BlockLink>
+  <BlockLink classes={["strip"]} href="/itg/misfits">
     <img src="/img/itg/misfits.png" alt="Misfits in the Prairie">
-  </a>
+  </BlockLink>
 </div>
 
 <h2 class="spacer0">singles</h2>

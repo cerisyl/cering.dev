@@ -1,0 +1,32 @@
+.support
+  flex(column, nowrap, end, end)
+  padding 8px
+  width calc(50% - 8px)
+  border-radius 4px
+  height 120px
+  position relative
+  overflow hidden
+  background-color accent
+  hover-border()
+  &-icon
+    w = 140px
+    right "calc(10% - %s / 2)" % w
+    top "calc(50% - %s / 2)" % w
+    fill alpha(lite, 0.15)
+    width w
+    position absolute
+  &-head
+    helv(40px, lite)
+    margin-bottom 0
+    position absolute
+    top -4px
+    left -8px
+  &-desc p
+    text(14px, lite, bold, italic)
+    margin-bottom 0
+    text-align right
+    width 300px
+  &-outer
+    flex(row, wrap, gap: 16px)
+    position relative
+    margin-bottom 16px

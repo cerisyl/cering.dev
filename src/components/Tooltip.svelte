@@ -1,5 +1,5 @@
 <script>
-  let { children, text } = $props();
+  let { children, text, extraClasses } = $props();
 </script>
 
 <div class="tooltip">

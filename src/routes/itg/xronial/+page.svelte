@@ -62,16 +62,16 @@
   <Meta title="Xronial Xyzygy" desc="an tech-oriented ITG micropack featuring music from Camellia's 2020 album, Xroniàl Xéro"/>
 </svelte:head>
 
-<GreebleBlock noMargin text="xronial"/>
+<GreebleBlock text="xronial"/>
 
 <div class="spacer center">
   <enhanced:img class="itg-logo" src={PackLogo} alt="Xronial Xyzygy"/>
 </div>
 
 <div class="spacer2x gaps-32">
-  <Action link="https://github.com/cerisyl/itg-releases/raw/main/packs/Xronial%20Xyzygy.zip" text="download" icon=""/>
-  <Action link="https://www.dropbox.com/scl/fi/zt2t93au2q9t75tklmobc/Xronial-Xyzygy.zip?rlkey=mkj0c9h9np0cszi93ynlwu9f3&st=dbvur9l5&dl=1" text="mirror 1" icon=""/>
-  <Action link="https://drive.google.com/file/d/1-TNMaF5DcEdnHZOhlRKW_UuF-JlUceed/view?usp=sharing" text="mirror 2" icon=""/>
+  <Action href="https://github.com/cerisyl/itg-releases/raw/main/packs/Xronial%20Xyzygy.zip" text="download" icon=""/>
+  <Action href="https://www.dropbox.com/scl/fi/zt2t93au2q9t75tklmobc/Xronial-Xyzygy.zip?rlkey=mkj0c9h9np0cszi93ynlwu9f3&st=dbvur9l5&dl=1" text="mirror 1" icon=""/>
+  <Action href="https://drive.google.com/file/d/1-TNMaF5DcEdnHZOhlRKW_UuF-JlUceed/view?usp=sharing" text="mirror 2" icon=""/>
 </div>
 
 <div class="double spacer">

@@ -1,10 +1,8 @@
 <script lang="js">
 	import Meta from 'components/layout/Meta.svelte';
-	import GreebleLine from 'components/greebles/Line.svelte';
-	import GreebleExs from 'components/greebles/Exs.svelte';
-	import GreebleText from 'components/greebles/Text.svelte';
 	import GreebleBlock from 'components/greebles/Block.svelte';
   import ChartSmall from 'components/ChartSmall.svelte';
+  import BlockLink from "components/BlockLink.svelte";
 
   const data = [
     //{bn:"", title:"", pack:"", contrib:"", link:""},
@@ -32,12 +30,12 @@
 <!--hero-size strip-->
 
 <div class="strips">
-  <a href="/itg/xronial" class="strip block-link">
+  <BlockLink classes={["strip"]} href="/itg/xronial">
     <img src="/img/itg/xronial.png" alt="Xronial Xyzygy">
-  </a>
-  <a href="/itg/odim" class="strip block-link">
+  </BlockLink>
+  <BlockLink classes={["strip"]} href="/itg/odim">
     <img src="/img/itg/odim.png" alt="Omega Dimension">
-  </a>
+  </BlockLink>
 </div>
 
 <h2>singles / collabs</h2>

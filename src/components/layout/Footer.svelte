@@ -1,45 +1,61 @@
 <script lang="js">
-	import Discord from 'src/img/icons/discord.svelte';
-	import Bluesky from 'src/img/icons/bluesky.svelte';
-	import Youtube from 'src/img/icons/youtube.svelte';
-  import Github from 'src/img/icons/github.svelte';
-  import Linkedin from 'src/img/icons/linkedin.svelte';
-  import Bandcamp from 'src/img/icons/bandcamp.svelte';
-  import Soundcloud from 'src/img/icons/soundcloud.svelte';
-  import Twitch from 'src/img/icons/twitch.svelte';
-  import Twitter from 'src/img/icons/twitter.svelte';
-  import Email from 'src/img/icons/mail.svelte';
+	import Link from 'components/text/Link.svelte';
+  import BlockLink from "components/BlockLink.svelte";
+  import { audio, playSound } from "src/routes/sfx.svelte";
 
   const socials = [
-    {name: "Discord",    url: "discord://discord.com/users/210385938918932480", element: Discord},
-    {name: "Bluesky",    url: "https://bsky.app/profile/cering.dev",           element: Bluesky},
-    {name: "YouTube",    url: "https://www.youtube.com/cering",                 element: Youtube},
-    {name: "Twitch",     url: "https://twitch.tv/cerisyl",                      element: Twitch},
-    {name: "Bandcamp",   url: "https://cering.bandcamp.com/",                   element: Bandcamp},
-    {name: "Github",     url: "https://github.com/cerisyl",                     element: Github},
-    {name: "LinkedIn",   url: "https://www.linkedin.com/in/cering/",            element: Linkedin},
-    //{name: "Soundcloud", url: "https://soundcloud.com/cerisyl",                 element: Soundcloud},
-    //{name: "Twitter",    url: "https://twitter.com/asteradd",                   element: Twitter},
-    {name: "Email",      url: "mailto:hello@cering.dev",                        element: Email},
+    {name: "Discord",   url: "discord://discord.com/users/210385938918932480"},
+    {name: "Bluesky",   url: "https://bsky.app/profile/cering.dev"},
+    {name: "YouTube",   url: "https://www.youtube.com/cering"},
+    {name: "Twitch",    url: "https://twitch.tv/cerisyl"},
+    {name: "Bandcamp",  url: "https://cering.bandcamp.com/"},
+    {name: "Github",    url: "https://github.com/cerisyl"},
+    {name: "mail",      url: "mailto:hello@cering.dev"},
   ];
-</script>
 
+  // import svgs
+  const icons = import.meta.glob(
+    '/src/img/icons/**.svg',
+    { eager: true, query: '?raw', import: 'default' }
+  );
+  const getIcon = name => icons[`/src/img/icons/${name.toLowerCase()}.svg`];
+
+  // badge copying
+  let tooltipText = "click to copy me!";
+  const copyButton = async () => {
+    playSound(audio.copy);
+    await navigator.clipboard.writeText(`<a href="https://cering.dev"><img src="https://cering.dev/img/88x31/ceri.gif" alt="cering.dev site button" width="88" height="31"></a>`);
+    tooltipText = "copied! 💜";
+  };
+  const resetTooltipText = async () => {
+    await setTimeout(() => {
+      tooltipText = "click to copy me!";
+    }, 100);
+  };
+
+</script>
 
 <footer class="footer">
   <div class="socials">
     {#each socials as social}
-      <a class="socials-link block-link" href={social.url} target="_blank" rel="noopener" title={social.name} aria-label={social.name}>
-        <social.element/>
-      </a>
+      <BlockLink external classes={["socials-link"]} href={social.url}> <!--title={social.name} aria-label={social.name}-->
+        {@html getIcon(social.name)}
+      </BlockLink>
     {/each}
   </div>
+  <div class="footer-bg">
+    <div class="footer-bg-inner"></div>
+  </div>
   <div class="footer-inner">
-    <a class="footer-8831 block-link" href="/">
-      <img src="/img/88x31/ceri.gif" alt="cering.dev">
-    </a>
+    <button class="footer-8831" onclick={copyButton} onmouseleave={resetTooltipText}>
+      <div class="tooltip-8831">
+        <img src="/img/88x31/ceri.gif" alt="cering.dev">
+        <span class="tooltip-8831-text">{tooltipText}</span>
+      </div>
+    </button>
     <p class="footer-text">
-      <b>© {new Date().getFullYear()} cering.dev</b>
-      <span class="footer-shouts">all rights reserved</span>
+      <b>© {new Date().getFullYear()} ceri enn</b>
+      <span class="footer-shouts">all rights reserved · <Link classes={["footer-map"]} href="/tree">site map</Link></span>
     </p>
   </div>
 </footer>

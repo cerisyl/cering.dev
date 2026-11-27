@@ -1,5 +1,6 @@
 <script lang="js">
 	import Logo from 'src/img/logo.svelte';
+  import Link from "components/text/Link.svelte";
   import { onMount } from 'svelte';
   import { afterNavigate } from '$app/navigation';
   import { fly } from 'svelte/transition';
@@ -75,7 +76,7 @@
 
 <header class="header">
   <div class="header-inner">
-    <a class="logo block-link" href="/" title="CERiNG">
+    <Link classes={["logo", "block-link"]} href="/"> <!--title="CERiNG"-->
       <Logo/>
       <p class="logo-title">
         {#if titles && titleVisible}
@@ -87,7 +88,7 @@
           </span>
         {/if}
       </p>
-    </a>
+    </Link>
   </div>
   <div class="header-end">
     <!-- <span>󱚻&nbsp;</span>

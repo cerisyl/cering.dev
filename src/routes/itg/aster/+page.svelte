@@ -1,11 +1,9 @@
 <script lang="js">
 	import Meta from 'components/layout/Meta.svelte';
-	import GreebleLine from 'components/greebles/Line.svelte';
-	import GreebleExs from 'components/greebles/Exs.svelte';
-	import GreebleText from 'components/greebles/Text.svelte';
-	import GreebleBlock from 'components/greebles/Block.svelte';
 	import Glitch from '../../../components/text/TextGlitch.svelte';
 	import Action from 'components/Action.svelte';
+	import Link from 'components/text/Link.svelte';
+  import BlockLink from "components/BlockLink.svelte";
 
   // function to import banners
   const banners = import.meta.glob(
@@ -17,7 +15,7 @@
 </script>
 
 <svelte:head>
-  <Meta title="Aster's Astral Adventure" desc='45-117560: your designated identification assigned by governing body of planet Enotis'/>
+  <Meta title="Aster's Astral Adventure" desc='45-117560 is your designated identification assigned by governing body of planet Enotis...'/>
 </svelte:head>
 
 <div class="aster">
@@ -26,11 +24,11 @@
 	</h1>
 
 	<div class="spacer gaps-32">
-		<Action link="https://github.com/cerisyl/mod-releases/raw/main/packs/Aster's%20Astral%20Adventure.zip" text="download" icon=""/>
-		<Action link="https://www.dropbox.com/scl/fi/rdu8xtm5vadp7r7onx75h/Aster-s-Astral-Adventure.zip?rlkey=pq7as7kqfaalmvpj0yjcw8exn&st=4q6xawwu&dl=0" text="mirror 1" icon=""/>
-		<Action link="https://drive.google.com/file/d/1-0XR3tHF53OVDkzzEHwSuN0JagyEjt7J/view?usp=sharing" text="mirror 2" icon=""/>
+		<Action href="https://github.com/cerisyl/mod-releases/raw/main/packs/Aster's%20Astral%20Adventure.zip" text="download" icon=""/>
+		<Action href="https://www.dropbox.com/scl/fi/rdu8xtm5vadp7r7onx75h/Aster-s-Astral-Adventure.zip?rlkey=pq7as7kqfaalmvpj0yjcw8exn&st=4q6xawwu&dl=0" text="mirror 1" icon=""/>
+		<Action href="https://drive.google.com/file/d/1-0XR3tHF53OVDkzzEHwSuN0JagyEjt7J/view?usp=sharing" text="mirror 2" icon=""/>
 	</div>
-	<p class="spacer2x right"><span class="comment">requires <a class="external" href="https://www.noti.tg/" target="_blank" rel="noopener">NotITG v3.1+</a></span></p>
+	<p class="right"><span class="comment">requires <Link external href="https://www.noti.tg/">NotITG v3.1+</Link></span></p>
 
 	<h2>a new life on Enotis</h2>
 
@@ -49,7 +47,7 @@
 	<h2 class="spacer0">chapters</h2>
 	<p><span class="comment">links lead to video lineouts instead of file downloads.</span></p>
 
-	<a class="chart block-link" href="https://www.youtube.com/watch?v=0qQ5dcmA0uc" target="_blank" rel="noopener">
+	<BlockLink external classes={["chart"]} href="https://www.youtube.com/watch?v=0qQ5dcmA0uc">
 		<div class="chart-card">
 			<div class="chart-bn">
 				<enhanced:img class="chart-img" src={Banner("ch0")} alt="Chapter 0 - The Fugitive"/>
@@ -59,6 +57,6 @@
 				<p class="chart-title">The Fugitive</p>
 			</div>
 		</div>
-	</a>
+	</BlockLink>
 
 </div>

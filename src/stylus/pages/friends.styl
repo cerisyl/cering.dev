@@ -1,0 +1,81 @@
+.mybtn
+  flex(row-reverse, nowrap, center, center, 16px)
+  padding 8px
+  background-color accent
+  border 1px solid accent-dark
+  border-radius 4px
+  margin-bottom 16px
+  &-call
+    &-head
+      helv(32px, lite)
+      margin-bottom -12px
+    &-text
+      text(16px, lite-color, bold, italic)
+      margin-bottom 0
+  &-arrow
+    head(64px, lite, bold)
+    margin-bottom 0
+  &-btn
+    line-height 0
+    border-radius 1px
+    outline 2px solid accent-dark
+    cursor pointer
+    hover-filter()
+    img
+      width 176px
+      image-rendering crisp-edges
+
+.friend
+  flex(row-reverse, nowrap, start, center, 16px)
+  padding 8px
+  background-color lite-color
+  border 1px solid accent
+  border-radius 4px
+  margin-bottom 16px
+  &-desc
+    h3, p
+      margin-bottom 0
+  a
+    line-height 0
+    hover-filter(brite: 130%)
+  img
+    width 176px
+    image-rendering crisp-edges
+
+.btncollection
+  flex(row, nowrap, start, stretch, 8px)
+  margin-bottom 16px
+  a
+    line-height 0
+  img
+    width 88px
+    animate((filter transform), 0.05s)
+    image-rendering crisp-edges
+    &:hover
+      filter brightness(110%) saturate(150%)
+      transform scale(13/11)
+  &-mine
+    flex(column, nowrap, start, stretch, 8px)
+    background-color lite-color
+    padding 16px 32px
+    border-radius 4px
+    position relative
+    border 1px solid accent
+    overflow hidden
+    &-head
+      helv(26px, accent)
+      position absolute
+      margin-bottom 0
+      bottom -12px
+      left -4px
+      user-select none
+    &-text
+      text(12px, accent,, italic)
+      position absolute
+      margin-bottom 0
+      right 2px
+      bottom 14px
+      user-select none
+  &-all
+    flex(row, wrap, right, center, 8px)
+    width calc((88px + 8px) * 6)

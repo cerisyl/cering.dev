@@ -1,5 +1,5 @@
 <script lang="js">
-  let { text, noMargin=false, dotted=false, right=false } = $props();
+  let { text, noMargin=true, right=false } = $props();
   const classList = ["greeble-block"];
   if (noMargin) { classList.push("greeble-no-margin") }
   if (right) { classList.push("greeble-is-right") }

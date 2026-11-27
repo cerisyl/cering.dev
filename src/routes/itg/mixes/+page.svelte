@@ -3,6 +3,7 @@
 	import GreebleBlock from 'components/greebles/Block.svelte';
 	import GreebleExs from 'components/greebles/Exs.svelte';
 	import Mix from 'components/Mix.svelte';
+	import Link from 'components/text/Link.svelte';
   import data from 'src/data/mix.yaml';
 </script>
 
@@ -22,13 +23,13 @@
 <GreebleExs/>
 
 <h2 class="spacer0">CERiSTREAMS 2</h2>
-<p><a href="/itg/streams2">Download CERiSTREAMS 2</a></p>
+<p><Link href="/itg/streams2">Download CERiSTREAMS 2</Link></p>
 {#each data.streams2 as mix}
 	<Mix {...mix}/>
 {/each}
 
 <h2 class="spacer0">CERiSTREAMS</h2>
-<p><a href="/itg/streams">Download CERiSTREAMS</a></p>
+<p><Link href="/itg/streams">Download CERiSTREAMS</Link></p>
 {#each data.streams as mix}
 	<Mix {...mix}/>
 {/each}

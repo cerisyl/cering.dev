@@ -1,0 +1,28 @@
+$figure-props()
+  width 38%
+  border-radius 4px
+  border 1px solid neutral
+.figure
+  &-left
+    $figure-props()
+    float left
+    margin-right 16px
+  &-right
+    $figure-props()
+    float right
+    margin-left 16px
+  &-image
+    border-radius 4px 4px 0 0
+    width 100%
+  &-caption
+    text(12px, neutral-2)
+    background-color lite-color
+    padding 6px
+    border-radius 0 0 4px 4px
+    text-align right
+    margin-top -4px
+    margin-bottom 0
+    position relative
+    width 100%
+    text-align justify
+    text-align-last right

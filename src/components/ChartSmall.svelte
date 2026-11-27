@@ -1,5 +1,6 @@
 <script lang="js">
   let { title, pack, bn, link, contrib } = $props();
+  import BlockLink from "./BlockLink.svelte";
 
   // function to import banners
   const banners = import.meta.glob(
@@ -14,7 +15,7 @@
     <div class="chart-small-bn">
       <enhanced:img class="chart-small-img" src={Banner} alt="{title}"/>
     </div>
-    <a class="chart-small-inner block-link" href={link} target="_blank" rel="noopener">
+    <BlockLink external classes={["chart-small-inner"]} href={link}>
       <p class="chart-small-meta">{title}
         {#if contrib}
           <span class="chart-small-contrib">(with {contrib})</span>
@@ -25,6 +26,6 @@
       {:else}
         <p class="chart-small-desc"><b>single</b><span class="symbol"></span></p>
       {/if}
-    </a>
+    </BlockLink>
   </div>
 </div>

@@ -1,10 +1,7 @@
 <script lang="js">
 	import Meta from 'components/layout/Meta.svelte';
-	import GreebleLine from 'components/greebles/Line.svelte';
-	import GreebleExs from 'components/greebles/Exs.svelte';
-	import GreebleText from 'components/greebles/Text.svelte';
-	import GreebleBlock from 'components/greebles/Block.svelte';
 	import Action from 'components/Action.svelte';
+	import Link from 'components/text/Link.svelte';
 </script>
 
 <svelte:head>
@@ -22,13 +19,13 @@
 		</div>
 		<div class="double-right">
 			<div class="actions-side">
-				<Action link="https://github.com/cerisyl/mod-releases/raw/main/packs/NJSRT1.zip" text="download" icon=""/>
-				<Action link="https://www.dropbox.com/scl/fi/vhsix5scht8e8udzsayfj/NJSRT1.zip?rlkey=3enxnwbaprrw6iqac85cacyvn&st=7vkkoadg&dl=1" text="mirror 1" icon=""/>
-				<Action link="https://drive.google.com/file/d/1-KFO0FleD637SAwZchfdYoWVl-Se_1TH/view?usp=sharing" text="mirror 2" icon=""/>
+				<Action href="https://github.com/cerisyl/mod-releases/raw/main/packs/NJSRT1.zip" text="download" icon=""/>
+				<Action href="https://www.dropbox.com/scl/fi/vhsix5scht8e8udzsayfj/NJSRT1.zip?rlkey=3enxnwbaprrw6iqac85cacyvn&st=7vkkoadg&dl=1" text="mirror 1" icon=""/>
+				<Action href="https://drive.google.com/file/d/1-KFO0FleD637SAwZchfdYoWVl-Se_1TH/view?usp=sharing" text="mirror 2" icon=""/>
 			</div>
 			<p class="njsrt-text right spacer0">premiered <b>01 Dec 2018</b></p>
 			<p class="njsrt-text right spacer0">released <b>25 Dec 2018</b></p>
-			<p class="right"><span class="comment">requires <a class="external" href="https://www.noti.tg/" target="_blank" rel="noopener">NotITG v3.1+</a></span></p>
+			<p class="right"><span class="comment">requires <Link external href="https://www.noti.tg/">NotITG v3.1+</Link></span></p>
 		</div>
 	</div>
 
@@ -64,22 +61,22 @@
 		<h3>writing</h3>
 		<div class="credits-section">
 			<p>CERiNG</p>
-			<p><a class="external" href="https://conro.org" target="_blank" rel="noopener">Conro Norock</a></p>
+			<p><Link external href="https://conro.org">Conro Norock</Link></p>
 		</div>
 
 		<h3>art</h3>
 		<div class="credits-section">
-			<p><a class="external" href="https://mementomari.art" target="_blank" rel="noopener">Marisol Segovia</a></p>
-			<p><a class="external" href="https://taronuke.net" target="_blank" rel="noopener">Alan “TaroNuke” James</a></p>
+			<p><Link external href="https://mementomari.art">Marisol Segovia</Link></p>
+			<p><Link external href="https://taronuke.net">Alan “TaroNuke” James</Link></p>
 		</div>
 
 		<h3>voice talent</h3>
 		<div class="credits-section">
-			<p><span class="credits-spacer"><a class="external" href="https://www.shannonhobby.com" target="_blank" rel="noopener">Shannon Hobby</a></span>Valorie Therton, Fives</p>
-			<p><span class="credits-spacer"><a class="external" href="https://www.darcymaguirevoiceover.com/" target="_blank" rel="noopener">Darcy Maguire-Wheelahan</a></span>Melvin Costell</p>
+			<p><span class="credits-spacer"><Link external href="https://www.shannonhobby.com">Shannon Hobby</Link></span>Valorie Therton, Fives</p>
+			<p><span class="credits-spacer"><Link external href="https://www.darcymaguirevoiceover.com/">Darcy Maguire-Wheelahan</Link></span>Melvin Costell</p>
 			<p><span class="credits-spacer">Conro Norock</span>Kaden Hapke</p>
 			<p><span class="credits-spacer">Marisol Segovia</span>Phoebe Ando-Davis</p>
-			<p><span class="credits-spacer"><a class="external" href="https://taschrittervo.carrd.co/" target="_blank" rel="noopener">Tasch Ritter</a></span>Neazra</p>
+			<p><span class="credits-spacer"><Link external href="https://taschrittervo.carrd.co/">Tasch Ritter</Link></span>Neazra</p>
 		</div>
 
 		<h3>special thanks</h3>

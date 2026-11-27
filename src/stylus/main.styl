@@ -1,29 +1,8 @@
-@require './util/color'
-@require './util/fonts'
-@require './util/mixins'
-@require './util/reset'
-@require './layout/footer'
-@require './layout/header'
-@require './layout/sidebar'
-@require './components/action'
-@require './components/chart'
-@require './components/masonry'
-@require './components/mix'
-@require './components/modals'
-@require './components/music'
-@require './components/greebles'
-@require './components/hero'
-@require './components/lang'
-@require './components/strip'
-@require './components/toggles'
-@require './components/tooltip'
-@require './pages/aster'
-@require './pages/commissions'
-@require './pages/itg'
-@require './pages/misfits'
-@require './pages/njsrt'
-@require './pages/resume'
-@require './pages/website'
+@require './util/*'
+@require './layout/*'
+@require './components/*'
+@require './pages/*'
+@require './pages/itg/*'
 
 html
 body
@@ -47,15 +26,10 @@ main
   &-inner
     flex(column, nowrap, start, stretch)
     border-top 4px solid lite
-  &.raw .window-inner
-    border-top none
-.raw
-  border none !important
-  a
-    text-decoration underline
 h1
-  head(72px, dark, 700, italic)
+  helv(72px, dark)
   margin-bottom 16px
+  letter-spacing -5px
 .h1-img
   margin-bottom 0
   image-rendering pixelated
@@ -87,6 +61,8 @@ li::before
 ul
   list-style-type none
   list-style-position inside
+.tabbed
+  margin-left 24px
 a
   color link
   font-weight 700
@@ -115,12 +91,13 @@ img
   scrollbar-width thin
   &-border
     position fixed
-    height calc(100dvh - (48px + 6px + 70px) * 2)
+    height calc(100dvh - (48px + 70px) * 2)
     width 3px
     background-image linear-gradient(180deg, dark 0%, dark 40%, lite 100%)
   &-inner
-    padding 12px 20px
+    padding 12px 24px
     padding-bottom calc(35px + 12px)
+    min-height 100%
     &::before, &::after
       display block
       mono(14px, neutral-2, 200)
@@ -186,6 +163,9 @@ img
   &-2
     @extends .gaps
     gap 2px
+  &-4
+    @extends .gaps
+    gap 4px
   &-8
     @extends .gaps
     gap 8px
@@ -199,9 +179,14 @@ img
     display flex
     justify-content space-between
 
-.flex-col
-  display flex
-  flex-flow column nowrap
+.flex
+  &-rowwrap
+    display flex
+    justify-content start
+    flex-wrap wrap
+  &-col
+    display flex
+    flex-flow column nowrap
 
 .double
   flex(row, nowrap, space-between)
@@ -215,3 +200,20 @@ img
   width 66%
 .grow-3
   width 75%
+
+.user
+  padding 0px 0.33em
+  border-radius 4px
+  hover-filter(sat: 130%)
+
+.pronoun
+  mono(10px, neutral-2, 900, italic)
+  position relative
+  top -5px
+  left -3px
+  margin-right -3px
+  letter-spacing -0.4px
+  &::before
+    content '['
+  &::after
+    content ']'
