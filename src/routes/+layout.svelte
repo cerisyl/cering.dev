@@ -4,9 +4,8 @@
   import Footer from 'components/layout/Footer.svelte';
   import { audio } from "src/routes/sfx.svelte";
   import '../stylus/main.styl';
-
   let { children } = $props();
-  export const ssr = true;
+
   export const prerender = true;
 </script>
 

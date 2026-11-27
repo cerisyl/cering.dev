@@ -4,8 +4,8 @@
 
   const mainClass   = disabled ? "action-off" : "action";
   const classArr    = [mainClass, "block-link", ...classes];
-  const target      = external ? "_blank" : "_self"
-  const rel         = external ? "noopener" : ""
+  const target      = external ? "_blank" : undefined;
+  const rel         = external ? "noopener" : undefined;
   const classesAll  = classArr.join(" ");
 </script>
 

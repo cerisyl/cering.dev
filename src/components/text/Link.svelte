@@ -3,8 +3,8 @@
   import { audio, playSound } from "src/routes/sfx.svelte";
 
   const classArr    = external ? ["external", ...classes] : classes;
-  const target      = external ? "_blank" : "_self";
-  const rel         = external ? "noopener" : "";
+  const target      = external ? "_blank" : undefined;
+  const rel         = external ? "noopener" : undefined;
   const classesAll  = classArr.length > 0 ? classArr.join(" ") : null;
 </script>
 
