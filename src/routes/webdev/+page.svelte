@@ -22,7 +22,7 @@
   source="https://github.com/raritanlibrary/www"
   image={{src: "/img/webdev/rpl.png", alt: "The homepage of Raritan Public Library"}}>
     <p>in addition to my duties as <Link href="resume">IT Specialist</Link>, i was tasked with redesigning this library's website following a 12-year period without a significant update. the old website, a Web 1.0-era design running off of fragments of poorly-maintained HTML and CSS, was completely overhauled using a frontend stack of <b>Pug</b>, <b>Stylus</b>, and <b>vanilla JavaScript</b>. i opted to use vanilla JS rather than React or Svelte since the Library's userbase viewed the site on older, slower devices (as far back as Windows XP!).</p>
-    <p>using Google's open-source <b>Lighthouse</b> toolkit, i continually audited the website to ensure new content was being loaded without issue. i also created a suite of <b>Bash</b> scripts to push updates to the library's webserver, pre-generate less frequently updated dynamic content using an API, and tabulate monthly statistics based on <b>Apache</b> access logs.</p>
+    <p>using Google's open-source <b>Lighthouse</b> toolkit, i continuously audited the website to ensure new content was being loaded without issue. i also created a suite of <b>Bash</b> scripts to push updates to the library's webserver, pre-generate less frequently updated dynamic content using an API, and tabulate monthly statistics based on <b>Apache</b> access logs.</p>
 </Website>
 
 <Website

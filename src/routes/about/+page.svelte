@@ -5,10 +5,25 @@
 	import ImageCaption from 'components/ImageCaption.svelte';
 	import User from 'components/text/User.svelte';
 	import Link from 'components/text/Link.svelte';
+  import { uiState } from '$lib/shared.svelte.js';
 
-	let idFocused = $state(false);
-	const toggleId = () => idFocused = !idFocused;
+	let innerWidth = $state(0);
+	let idFocused = $derived(innerWidth >= 650 && uiState.modalOpen);
+	const toggleId = () => {
+		if (innerWidth >= 650) {
+			uiState.modalOpen = !uiState.modalOpen;
+		};
+	};
+
+	$effect(() => {
+		if (innerWidth < 650 && uiState.modalOpen) {
+			uiState.modalOpen = false;
+		};
+	});
+
 </script>
+
+<svelte:window bind:innerWidth/>
 
 <svelte:head>
   <Meta title="about" desc='all about ceri enn, the face behind the CERiNG name'/>
@@ -30,21 +45,26 @@
 	</div>
 </div>
 
-<div class="abouttray">
-	<p class="abouttray-caption"><b>hey, that’s my id card! try clicking it!</b><br>(illust. <User uname="mangoafterdawn"/>)</p>
+<div class="about-first">
+	<div class="about-tray">
+		<p class="about-tray-caption"><b>hey, that’s my id card! <b class="about-tray-instruct">try clicking it!<br></b></b>(illust. <User uname="mangoafterdawn"/>)</p>
+	</div>
+
+	<div class="about-opener">
+		<p>hi, i’m <b>ceri</b> <span class="pronoun">they/she</span>! if you’ve found yourself on this page, you’re probably familar with my work in one or more places, such as lowiro’s <em>Arcaea</em>, the Stamina Nation ITG community, or the NotITG modcharting scene.</p>
+
+		<p>if you’re short on time, here are some things i enjoy:</p>
+		<ul>
+			<li>In the Groove (open-source <i>Dance Dance Revolution</i>)</li>
+			<li>web development and graphic/ui/ux design</li>
+			<li>Linux distros (NixOS my beloved)</li>
+			<li>info tech (IT; that’s my day job!)</li>
+			<li>listening to and composing music</li>
+			<li>traveling</li>
+		</ul>
+	</div>
 </div>
 
-<p>hi, i’m <b>ceri</b> <span class="pronoun">they/she</span>! if you’ve found yourself on this page, you’re probably familar with my work in one or more places, such as lowiro’s <em>Arcaea</em>, the Stamina Nation ITG community, or the NotITG modcharting scene.</p>
-
-<p>if you’re short on time, here are some things i enjoy:</p>
-<ul class="tabbed">
-	<li>In the Groove (open-source <i>Dance Dance Revolution</i>)</li>
-	<li>web development and graphic/ui/ux design</li>
-	<li>Linux distros (NixOS my beloved)</li>
-	<li>info tech (IT; that’s my day job!)</li>
-	<li>listening to and composing music</li>
-	<li>traveling</li>
-</ul>
 <p class="center">if you want a more professional look at me, you might want to check out my <Link href="/resume">resume</Link>!</p>
 
 <GreebleExs/>
@@ -106,5 +126,3 @@
 <GreebleExs/>
 
 <p>recently, i’m starting to focus more on self-actualizing, both irl and here in my little corner of the internet! i’ve realized so much about myself just in the past year (blogpost on that soon), and i’m excited to begin sharing more and more with you. i highly suggest you subscribe to my <Link href="/rss.xml">RSS feed</Link>...don’t miss out on anything!</p>
-
-<div class="modal" class:modal-hidden={!idFocused}></div>

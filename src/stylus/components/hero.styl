@@ -14,6 +14,9 @@
       border 1px solid accent
       background-color accent
       border-left none
+      +mobile-xl()
+        border-left 1px solid accent
+        border-radius 0 0 8px 8px
 
 .home
   &-heroes
@@ -26,8 +29,8 @@
       border-radius 8px
       p
         position relative
-        specify(10px, dark, bold)
-        letter-spacing 10px
+        extended(9px, dark)
+        letter-spacing 8px
         margin-bottom 0
         writing-mode sideways-lr
         text-align left
@@ -41,3 +44,20 @@
       flex(row, nowrap, space-between, start, gap: 8px)
       &-l
         flex(column, nowrap, start, start, gap: 8px)
+  +mobile-xl()
+    &-heroes-main
+      flex(column, nowrap, start, stretch)
+      p
+        text-align right
+        writing-mode unset
+        padding 6px
+        border-radius 8px 8px 0 0
+        border-right 1px solid accent
+        border-bottom none
+  +mobile()
+    &-heroes-ex, &-heroes-ex-l
+      width 100%
+    &-heroes-ex
+      flex(column-reverse, nowrap, start, stretch, gap: 8px)
+    &-heroes-ex-l
+      flex(column, nowrap, start, stretch, gap: 8px)

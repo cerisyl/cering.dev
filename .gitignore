@@ -29,3 +29,9 @@ vite.config.ts.timestamp-*
 static/rss.xml
 src/lib/generated/*
 !src/lib/generated/.gitkeep
+
+# Built redirects
+src/routes/ceristreams
+src/routes/ceristreams2
+src/routes/mixes
+src/routes/gfx

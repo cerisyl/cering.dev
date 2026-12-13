@@ -68,7 +68,7 @@
   <enhanced:img class="itg-logo" src={PackLogo} alt="Omega Dimension"/>
 </div>
 
-<div class="spacer2x gaps-32">
+<div class="actions-spread spacer2x">
   <Action href="https://github.com/cerisyl/itg-releases/raw/main/packs/Xronial%20Xyzygy.zip" text="download" icon=""/>
   <Action href="https://www.dropbox.com/scl/fi/5aco98wxx6lgm8x2eldxq/Omega-Dimension.zip?rlkey=5iwc2pqy235ud35b9tso6bfbz&st=fkn56dn8&dl=1" text="mirror 1" icon=""/>
   <Action href="https://drive.google.com/file/d/1-PPFC8sLUhk11Cb7SzOAGe86OocFVMQ0/view?usp=sharing" text="mirror 2" icon=""/>
@@ -93,7 +93,7 @@
 <div class="itg">
   <div class="gaps-space">
     <div><!----></div>
-    <div class="gaps-16">
+    <div class="togglebar-outer">
       <p class="togglebar-label">sort by</p>
       <div class="togglebar">
         <button onclick={() => {sortData("bpm")}} class:togglebar-on={sortMode === "bpm"} class="togglebar-first">bpm</button>

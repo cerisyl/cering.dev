@@ -7,23 +7,20 @@ modal-box()
   margin-bottom 0
 
 .modal
-  position fixed
-  overflow hidden
-  overscroll-behavior contain
+  position absolute
+  z-index 19
   top 0
   left 0
   width 100%
   height 100%
-  background-color alpha(dark, 0.85)
-  z-index 30
-  flex(column, nowrap, center, center, gap: 16px)
+  display none
+  opacity 0
+  pointer-events none
   animate(opacity)
-  &-hidden
-    position absolute
-    overflow visible
-    overscroll-behavior auto
-    opacity 0
-    visibility hidden
+  flex(column, nowrap, center, center, gap: 24px)
+  opacity 1
+  &-active
+    //
   &-image
     max-width 83.33%
     max-height 83.33%
@@ -32,10 +29,22 @@ modal-box()
     padding 24px
     border-radius 8px
     box-shadow 0px 0px 20px dark
+    margin -8px 0
     z-index 1
   &-index
     modal-box()
     padding 6px 16px
+    text-align center
+    line-height 16px
+  &-comment
+    text(12px, dark,, italic)
   &-caption
     modal-box()
     padding 8px 24px
+  +laptop()
+    gap 0px
+    height calc(100dvh - 70px)
+    margin-top calc(70px - 24px)
+    // &-image
+    //   max-width 75%
+    //   max-height 75%

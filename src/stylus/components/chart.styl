@@ -11,7 +11,6 @@ flip-filters()
     flex(row, nowrap)
     height $height
     position relative
-    overflow hidden
     transition transform 0.7s cubic-bezier(0.33,1,0.68,1)
     &-flipped
       user-select none
@@ -31,7 +30,7 @@ flip-filters()
       border-radius 4px 4px 0 0
   &-img
     position relative
-    width 100%
+    object-fit cover
     filter contrast(90%) brightness(45%)
     flip-filters()
   &-graph
@@ -44,9 +43,11 @@ flip-filters()
       width 425px
       height $height * 0.75
       border-radius 0 0 4px 0
+      +mobile-xl()
+        width calc(100dvw - 400px/2)
   &-inner
     z-index 1
-    flex(column, nowrap, end, stretch)
+    flex(column, nowrap, end, flex-start)
     padding 8px
     width 100%
     flip-filters()
@@ -58,6 +59,7 @@ flip-filters()
   &-title
     head(36px, lite, 700)
     margin-bottom -8px
+    white-space nowrap
   &-subtitle
     head(16px, lite, 700, italic)
   &-diffs
@@ -73,7 +75,7 @@ flip-filters()
     text-align right
     font-weight bold
   &-mix
-    z-index 2
+    z-index 1
     flex(align: space-between)
     background-color neutral-2
     border-radius 0 0 4px 4px
@@ -109,6 +111,20 @@ flip-filters()
       bottom 9px
       right 0
       animate((letter-spacing right bottom))
+    +mobile()
+      height 15px
+      &:hover
+        height calc(15px + 8px)
+        bottom 8px
+        margin-bottom -8px
+        & ^[-1]-listen
+          bottom 0px
+        & ^[-1]-play
+          letter-spacing 2px
+      &-listen
+        bottom 4px
+      &-listen, &-play
+        font-size 26px
   &-more
     width 0
     height 100%
@@ -158,24 +174,35 @@ flip-filters()
     padding 8px
     width 100%
     z-index 2
+    +laptop()
+      align-items center
   &-meta
     text(16px, lite, bold)
     margin-bottom 0
+    text-align left
+    white-space nowrap
+    +laptop()
+      flex(column, x-align: stretch)
+      height 36px
+    +mobile-xl()
+      flex-grow 1
   &-contrib
     text(12px, neutral, bold, italic)
   &-desc
     text(16px, lite, normal)
-    flex-grow 1
     text-align right
     margin-bottom 0
+    flex-grow 1
+    +mobile-xl()
+      flex-grow unset
+      min-width 132px
+      width 132px
 
 diff()
   flex(align: center, x-align: center)
   border-radius 4px
   width 22px
   height 22px
-  cursor pointer
-  user-select none
   span
     margin-left 1px
   &:hover
@@ -201,8 +228,6 @@ for key, value in diffs
       border-radius 4px
       padding 4px 4px 2px 4px
       width 56px
-      cursor pointer
-      user-select none
       background-color value
       text-align center
       span

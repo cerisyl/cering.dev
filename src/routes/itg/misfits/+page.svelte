@@ -13,19 +13,19 @@
 		<img src="/img/headers/misfits.png" alt="Misfits in the Prairie">
 	</h1>
 
-	<div class="double spacer">
-		<div class="double-left grow-3">
-			<iframe class="itg-embed" title="Misfits in the Prairie" src="https://www.youtube.com/embed/yV0XQziHyy4?modestbranding=0&rel=0" frameborder="0" scrolling="no" allowfullscreen></iframe>
-		</div>
-		<div class="double-right">
-			<div class="actions-side">
+	<div class="itg-preview">
+		<iframe class="itg-preview-embed" title="Misfits in the Prairie" src="https://www.youtube.com/embed/yV0XQziHyy4?modestbranding=0&rel=0" frameborder="0" scrolling="no" allowfullscreen></iframe>
+		<div class="itg-preview-other">
+			<div class="actions-right">
 				<Action href="https://github.com/cerisyl/mod-releases/raw/main/packs/Misfits%20in%20the%20Prairie.zip" text="download" icon=""/>
 				<Action href="https://www.dropbox.com/scl/fi/fr07tx5ukekfzuvzp3l52/Misfits-in-the-Prairie.zip?rlkey=iedxx67y3rb3q36ftau62pl5r&st=gnezj2im&dl=1" text="mirror 1" icon=""/>
 				<Action href="https://drive.google.com/file/d/12TklBQUOF30aQY6HnujQZS3j1PyU-xDJ/view?usp=sharing" text="mirror 2" icon=""/>
 			</div>
-			<p class="misfits-text right spacer0">premiered <b>24 Nov 2019</b></p>
-			<p class="misfits-text right spacer0">released <b>11 Jan 2020</b></p>
-			<p class="right"><span class="comment">requires <Link external href="https://www.noti.tg/">NotITG v3.1+</Link></span></p>
+			<div class="itg-preview-meta">
+				<p class="misfits-text right spacer0">premiered <b>24 Nov 2019</b></p>
+				<p class="misfits-text right spacer0">released <b>11 Jan 2020</b></p>
+				<p class="right"><span class="comment">requires <Link external href="https://www.noti.tg/">NotITG v3.1+</Link></span></p>
+			</div>
 		</div>
 	</div>
 

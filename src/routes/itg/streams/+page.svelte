@@ -68,7 +68,7 @@
   <enhanced:img class="itg-logo" src={PackLogo} alt="CERiSTREAMS"/>
 </div>
 
-<div class="spacer2x gaps-32">
+<div class="actions-spread spacer2x">
   <Action href="https://github.com/cerisyl/itg-releases/raw/main/packs/CERiSTREAMS.zip" text="download" icon=""/>
   <Action href="https://www.dropbox.com/scl/fi/7ki7xgio8c2ssip3fopzx/CERiSTREAMS.zip?rlkey=q57adb68uzszqyvem49aobiw2&e=1&st=bpy4jmdy&dl=1" text="mirror 1" icon=""/>
   <Action href="https://drive.google.com/file/d/1u2wyB-pdXf-_R02abaloYYKUL9kwvmdQ/view?usp=sharing" text="mirror 2" icon=""/>
@@ -98,7 +98,7 @@
 <div class="itg">
   <div class="gaps-space">
     <div class="gaps-8"></div>
-    <div class="gaps-16">
+    <div class="togglebar-outer">
       <p class="togglebar-label">sort by</p>
       <div class="togglebar">
         <button onclick={() => {sortData("bpm")}} class:togglebar-on={sortMode === "bpm"} class="togglebar-first">bpm</button>

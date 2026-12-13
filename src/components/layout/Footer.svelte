@@ -55,7 +55,7 @@
     </button>
     <p class="footer-text">
       <b>© {new Date().getFullYear()} ceri enn</b>
-      <span class="footer-shouts">all rights reserved · <Link classes={["footer-map"]} href="/tree">site map</Link></span>
+      <span class="footer-shouts">version {__VERSION__} · <Link classes={["footer-map"]} href="/tree">site map</Link></span>
     </p>
   </div>
 </footer>

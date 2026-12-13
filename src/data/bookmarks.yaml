@@ -1,0 +1,357 @@
+tools:
+  desc: general tools, lists, and other handy resources! 
+  items:
+  - {name:    Awesome Lists,
+    url:      https://github.com/sindresorhus/awesome,
+    favicon:  awesome,
+    desc:     "a collection of “awesome” resource lists spanning various programming languages, project topics, and more. anything you could imagine is probably here!"}
+
+  - {name:    LingoJam,
+    url:      https://lingojam.com,
+    favicon:  lingojam,
+    desc:     "various text transformers. have you ever seen me write like 𝓽𝓱𝓲𝓼 or like ｔｈｉｓ?"}
+
+  - {name:    All Tools Verse,
+    url:      https://alltoolsverse.com,
+    favicon:  alltools,
+    desc:     "various tools, including calculators, converters, and other generators."}
+
+  - {name:    When2meet,
+    url:      https://www.when2meet.com,
+    favicon:  when2meet,
+    desc:     "a no-frills meeting scheduler. especially great for when different time zones are involved!"}
+
+  - {name:    WolframAlpha,
+    url:      https://www.wolframalpha.com,
+    favicon:  wolfram,
+    desc:     "one of my all-time favorite calculators, amazing for any type of math and more!<br><span class=\"comment-sm-warn\">there are processing time limits on individual queries, so you may get half-complete answers.</span>"}
+
+  - {name:    MW YouTube Metadata Exporter,
+    url:      https://mattw.io/youtube-metadata/bulk,
+    favicon:  mwyt,
+    desc:     "a bulk information exporter for YouTube playlists and channels. amazing for archival, pairs nicely with <a class=\"external\" href=\"https://github.com/yt-dlp/yt-dlp\" target=\"_blank\" rel=\"noopener\">yt-dlp</a>!"}
+
+  - {name:    currentmillis,
+    url:      https://currentmillis.com/datetime,
+    favicon:  currentmillis,
+    desc:     "an extremely basic datetime generator."}
+
+  - {name:    Stream URL Extractor,
+    url:      https://pwn.sh/tools/getstream.html,
+    favicon:  pwnsh,
+    desc:     "enter a Twitch stream, get a URL! i use this lots for multi-stream previews on OBS."}
+
+  - {name:    TravelTime,
+    url:      https://app.traveltime.com,
+    favicon:  traveltime,
+    desc:     "see a heatmap of how far you can travel in a certain amount of time!"}
+
+
+itg:
+  desc: charting tools and other <i>ITGmania</i>-related resources.
+  items:
+  - {name:    ITGdb,
+    url:      https://itgdb.net,
+    favicon:  itg,
+    desc:     "the ultimate searchable database for ITG packs and charts, created by <a class=\"user external block-link\" target=\"_blank\" rel=\"noopener\" style=\"color: color-mix(#6acad1 100%, black 50%); background-color: color-mix(#6acad1 100%, white 80%);\" href=\"https://github.com/som1sezhi\">@som1sezhi</a>. amazing for discovery and curation. oh, and you can <a class=\"external\" href=\"https://github.com/som1sezhi/itgdb\" target=\"_blank\" rel=\"noopener\">self-host</a> your own instance!"}
+
+  - {name:    Stamina Nation Resources,
+    url:      https://docs.google.com/spreadsheets/d/1xosuveRFATAnV-W5Q4kAx-CKoknF3y34i7eItMU8tUU,
+    favicon:  sheets,
+    desc:     "a collection of spreadsheets and other resources for players in the Stamina Nation subcommunity. includes actively maintained data for player achievements, tournament performance, charts, and even lore!"}
+
+  - {name:    ITG Difficulty Predictor,
+    url:      https://som1sezhi.github.io/itg-difficulty-predictor,
+    favicon:  itgdiff,
+    desc:     "another great tool by <a class=\"user external block-link\" target=\"_blank\" rel=\"noopener\" style=\"color: color-mix(#6acad1 100%, black 50%); background-color: color-mix(#6acad1 100%, white 80%);\" href=\"https://github.com/som1sezhi\">@som1sezhi</a>! this takes existing chart data and uses cool machine learning stuff to determine a rating by calculating player exhaustion. it’s not perfect, but it does a solid job, especially for stamina charts!"}
+
+  - {name:    Zmod,
+    url:      https://github.com/zarzob/Simply-Love-SM5,
+    favicon:  itg,
+    desc:     "no contest, the best fork of the Simply Love theme for <i>ITGmania</i>. this includes a lot of quality of life features such as 10ms timing windows, broken run measure counters, and better judgment statistics. seriously, why <i>isn’t</i> this stuff in the main branch?!"}
+
+  - {name:    flat9 BPM Tapper,
+    url:      https://twotwos.nekoweb.org/flat9,
+    favicon:  flat9,
+    desc:     "an easy-to-use tool to determine a song’s BPM. just tap to the beat!"}
+
+  - {name:    Bermuda Triangle,
+    url:      https://bermudatriangle.tech,
+    favicon:  bermuda,
+    desc:     "scroll normalizer for charts with BPM changes. also includes a tool to make mines fake!"}
+
+  - {name:    The Music of In the Groove,
+    url:      https://docs.google.com/spreadsheets/d/1T30m47O41aP0Kc3rbkIwsc_yo9X4GuvOLmaoJcv54Is,
+    favicon:  sheets,
+    desc:     "extended/full versions of songs from the original <i>In the Groove</i> games, part of Nick Shutter’s research on <a class=\"external\" href=\"https://www.youtube.com/watch?v=z2VUYsU9cFA\" target=\"_blank\" rel=\"noopener\">The Lost Music of In the Groove</a>."}
+
+inspiration:
+  desc: frequent sources of inspiration i use for graphic and web design.
+  items:
+  - {name:    Consumer Aesthetics Research Institute (CARI),
+    url:      https://cari.institute,
+    favicon:  cari,
+    desc:     "one of my favorite websites, a comprehensive database and community to document consumer ephemera starting from the 1970s! if you know me, i spend most of my time looking through the artifacts from the 90s-00s. if somehow this isn’t enough, i highly suggest checking out <a class=\"external\" href=\"https://www.are.na/evan-collins-1522646491\" target=\"_blank\" rel=\"noopener\">Evan Collins’ Are.na page</a>, which includes newer research and other non-formalized aesthetics!"}
+
+  - {name:    Web Design Museum,
+    url:      https://www.webdesignmuseum.org,
+    favicon:  webdesignmuseum,
+    desc:     "a museum detailing the evolution of popular websites over the last ~30 years. a more navigable alternative to the Wayback Machine."}
+
+  - {name:    Webpages from late 90s-00s,
+    url:      https://imgur.com/gallery/webpages-from-late-90s-00s-zaI4Oh2,
+    favicon:  imgur,
+    desc:     "a Imgur collection of webpage screenshots from the turn of the millennium."}
+
+  - {name:    Web Screenshots 2001-2026,
+    url:      https://www.dmdev.it/webscreens,
+    favicon:  dm,
+    desc:     "another collection of webpage screenshots from this century. lots of stuff from around the late web 2.0 era in 2008-2012!"}
+
+
+webdev:
+  desc: web development and design resources, both for the new and old web.
+  items:
+  - {name:    Type Scale,
+    url:      https://typescale.com,
+    favicon:  typescale,
+    desc:     "a visual calculator for scaling headings and body text."}
+
+  - {name:    nivo,
+    url:      https://nivo.rocks,
+    favicon:  nivo,
+    desc:     "a JavaScript data visualization library. i’ve never gotten a chance to use this, but it looks neat!"}
+
+  - {name:    Material UI Colors & Palettes,
+    url:      https://materialui.co,
+    favicon:  mui,
+    desc:     "frequently used color palettes from various design systems/libraries, like Material and Tailwind."}
+
+  - {name:    eightyeightthirtyone,
+    url:      https://eightyeightthirty.one,
+    favicon:  "8831",
+    desc:     "an interactive web graph of 88x31 buttons and where they link to. <br><span class=\"comment-sm-warn\">this site is very graphics-intensive. be safe!</span>"}
+
+  - {name:    AInspector,
+    url:      https://opena11y.github.io/ainspector,
+    favicon:  ainspector,
+    desc:     "a browser extension to evaluate website accessibility in accordance with WCAG guidelines."}
+
+  - {name:    Webcore Aesthetic,
+    url:      https://thuvien.org/webcore/browse,
+    favicon:  webcore,
+    desc:     "a massive assortment of old web graphics. buttons, blinkies, banners, you name it!"}
+
+  - {name:    88x15 badge collection,
+    url:      https://sh2.us/buttons,
+    favicon:  sh2us,
+    desc:     "a categorized collection of 88x15 badges."}
+
+  - {name:    Ultimate CSS Gradient Generator,
+    url:      https://www.colorzilla.com/gradient-editor,
+    favicon:  colorzilla,
+    desc:     "a Photoshop-like CSS gradient editor. the presets are amazing for Aero-esque aethetics!"}
+
+
+icon sets:
+  desc: SVG icon sets for web applications and other projects.
+  items:
+  - {name:    Simple Icons,
+    url:      https://simpleicons.org,
+    favicon:  simpleicons,
+    desc:     "an icon library for brands. this has a ridiculous amount of icons!"}
+
+  - {name:    Appa Sariicon,
+    url:      https://artlesshand.com/portfolio/proto/sariicons,
+    favicon:  sariicon,
+    desc:     "low-pixel SMS icons that feel ripped straight from the flip phone era."}
+
+  - {name:    Iconify Icon Sets,
+    url:      https://icon-sets.iconify.design,
+    favicon:  iconify,
+    desc:     "a library of icon libraries, featuring over 250 icon sets!"}
+
+
+computing:
+  desc: programming, information technology, and operating system resources. 
+  items:
+  - {name:    endoflife.date,
+    url:      https://endoflife.date,
+    favicon:  eoldate,
+    desc:     "tracks lifecycle and support information for ~500 operating systems, programming languages, and other services."}
+
+  - {name:    homoglyph,
+    url:      https://github.com/codebox/homoglyph,
+    favicon:  github,
+    desc:     "a library to detect character lookalikes (see this <a class=\"external\" target=\"_blank\" rel=\"noopener\">list of characters</a>). highly recommended for microblogging services that sic bots on you when posting specific keywords!"}
+
+  - {name:    Using a GPU between a Linux host and Windows VM,
+    url:      https://www.youtube.com/watch?v=m8xj2Py8KPc,
+    favicon:  blandman,
+    desc:     "did you know you can swap a GPU between host and VM without having to restart your system? possibly one of the greatest tutorials of all time."}
+
+  - {name:    Git Cheatsheet,
+    url:      https://github.com/arslanbilal/git-cheat-sheet/blob/main/README.md,
+    favicon:  github,
+    desc:     "an extensive, categorized list of Git commands."}
+
+  - {name:    tldr,
+    url:      https://tldr.inbrowser.app,
+    favicon:  tldr,
+    desc:     "simplified summaries of terminal commands and their frequently used switches/parameters. also available as a <a class=\"external\" href=\"https://github.com/tealdeer-rs/tealdeer\" target=\"_blank\" rel=\"noopener\">command-line module</a>."}
+
+  - {name:    TruthTables,
+    url:      https://www.truthtabl.es,
+    favicon:  truthtables,
+    desc:     "a simple truth table generator."}
+
+  - {name:    Nerd Fonts,
+    url:      https://www.nerdfonts.com,
+    favicon:  nerdfonts,
+    desc:     "popular monospace fonts with a massive library of icons baked in as Unicode points."}
+
+  - {name:    regex101,
+    url:      https://regex101.com,
+    favicon:  regex101,
+    desc:     "everyone’s favorite regular expression / pattern matching tester."}
+
+
+audio production:
+  desc: resources for forms of audio production and manipulation, such as composition, sound design, and DJing.
+  items:
+  - {name:    NEWER VGM Sound Sources,
+    url:      https://docs.google.com/spreadsheets/d/1JJBlHHDc65fhZmKUGLrDTLCm6rfUU83-kbuD8Y0zU0o,
+    favicon:  sheets,
+    desc:     "an enormous catalog of presets, sound banks, and other samples used in video games."}
+
+  - {name:    Sonniss GameAudioGDC,
+    url:      https://sonniss.com/gameaudiogdc,
+    favicon:  sonniss,
+    desc:     "royalty-free sound effect libraries, released annually since 2015."}
+
+  - {name:    MSST Bible,
+    url:      https://msst-bible.pages.dev,
+    favicon:  msst,
+    desc:     "everything you need to know about how to split out instrument tracks into separate audio files. great for plunderphonics, karaoke and DJing!"}
+
+  - {name:    KHinsider,
+    url:      https://downloads.khinsider.com,
+    favicon:  khinsider,
+    desc:     "video game soundtracks and sound effects."}
+
+  - {name:    xxx.joshw.info,
+    url:      https://vgm.hcs64.com,
+    favicon:  joshw,
+    desc:     "raw data files from video game soundtracks and sound effects."}
+
+
+multimedia:
+  desc: visual resources for multimedia projects, photo editing, and video editing. plenty of royalty-free textures and stock footage!
+  items:
+  - {name:    r/NameThatSong FAQ,
+    url:      https://www.reddit.com/r/NameThatSong/wiki/faq,
+    favicon:  namethatsong,
+    desc:     "an easy-to-ctrl+f list of music that frequently circulates short-form content online."}
+
+  - {name:    procedurally generated alchemy circles,
+    url:      http://ciaccodavide.altervista.org/qbdp/procGenStuff/?n=100,
+    favicon:  "",
+    desc:     "exactly what it says on the tin. refresh to generate more!"}
+
+  - {name:    To Audio & Back Again,
+    url:      https://exa.y2k.diy/junk/imgaudio,
+    favicon:  exa,
+    desc:     "a neat how-to on generating visual effects by converting images to and from lossy audio."}
+
+  - {name:    Poly Haven,
+    url:      https://polyhaven.com/all,
+    favicon:  polyhaven,
+    desc:     "a public library of 3D modeling textures."}
+
+  - {name:    Public signage typefaces,
+    url:      https://en.wikipedia.org/w/index.php?title=List_of_public_signage_typefaces,
+    favicon:  wikipedia,
+    desc:     "a list of typefaces used on public roadways, metro systems, and in airports."}
+
+  - {name:    iTunes Artwork Finder,
+    url:      https://bendodson.com/projects/itunes-artwork-finder,
+    favicon:  bendodson,
+    desc:     "fetch ridiculously high-quality artwork of media on iTunes and Apple Music."}
+
+  - {name:    macOS Wallpapers,
+    favicon:  apple,
+    url:     https://photos.google.com/share/AF1QipNNQyeVrqxBdNmBkq9ILswizuj-RYJFNt5GlxJZ90Y6hx0okrVSLKSnmFFbX7j5Mg?key=RV8tSXVJVGdfS1RIQUI0Q3RZZVhlTmw0WmhFZ2V3,
+    desc:     "a near-complete collection of wallpapers used on macOS devices."}
+
+  - {name:    iOS Wallpapers,
+    favicon:  apple,
+    url:     https://photos.google.com/share/AF1QipNi8VN2pw2Ya_xCV8eFgzEZmiXDy1-GwhXbqFtvXoH3HypF10as9puV8FdoVZpOZA?key=WkZjQTIxQTM5a01oZkNUYTE2ZllKTVJKZk1CMTR3\,
+    desc:     "another near-complete collection of wallpapers used on iOS devices."}
+
+  - {name:    Frutiger Aero Archive,
+    url:      https://frutigeraeroarchive.org,
+    favicon:  frutigeraero,
+    desc:     "<i>“a digital museum and tribute to old 2000s aesthetics, notably Frutiger Aero.”</i>"}
+
+  - {name:    Free Stock Footage Archive,
+    url:      https://www.youtube.com/channel/UCy8fgmCsEDIKMWx4Zi0CvNQ,
+    favicon:  freestock,
+    desc:     "YouTube channel with a variety of abstract effects, overlay textures, and VJ loops."}
+
+  - {name:    Unsplash,
+    url:      https://unsplash.com,
+    favicon:  unsplash,
+    desc:     "obligatory plug for one of the most popular free stock image libraries."}
+
+miscellany:
+  desc: a grab bag of all the other cool stuff i’ve come across on the net!
+  items:
+  - {name:    LightningMaps,
+    url:      https://www.lightningmaps.org,
+    favicon:  lightningmaps,
+    desc:     "a live, contributor-driven map of recent lightning strikes across the world."}
+
+  - {name:    Stellarium,
+    url:      https://stellarium-web.org,
+    favicon:  stellarium,
+    desc:     "a virtual planetarium, helpful for stargazing activities! also has a mobile app!"}
+
+  - {name:    MuscleWiki,
+    url:      https://musclewiki.com,
+    favicon:  musclewiki,
+    desc:     "a workout guide targeting specific muscles and muscle groups."}
+
+  - {name:    Terms of Service; Didn’t Read,
+    url:      https://tosdr.org,
+    favicon:  tosdr,
+    desc:     "human-summarized terms of service pages you’ll actually read. think twice about shoving your data off to some of these service providers!"}
+
+  - {name:    Product Chart,
+    url:      https://www.productchart.com,
+    favicon:  productchart,
+    desc:     "neat little graphs of current-market tech products, like smartphones, monitors, and drives!"}
+
+  - {name:    RTINGS.com,
+    url:      https://www.rtings.com,
+    favicon:  rtings,
+    desc:     "product testing lab for everything from mattresses to vacuums. probably the best freemium alternative to something like Consumer Reports."}
+
+  - {name:    noclip,
+    url:      https://noclip.website,
+    favicon:  noclip,
+    desc:     "ever wanted to see what your favorite video game levels look like from every angle?"}
+
+  - {name:    Apple Rankings,
+    url:      https://applerankings.com,
+    favicon:  applerankings,
+    desc:     "no, not Apple products, like <i>apples</i> apples..."}
+
+  - {name:    PlayPhrase.me,
+    url:      https://www.playphrase.me,
+    favicon:  playphrase,
+    desc:     "a searchable video database of phrases from movies and TV."}
+
+  - {name:    ertdfgcub,
+    url:      https://ertdfgcvb.xyz/p2/category/play/index.html,
+    favicon:  ertdfgcvb,
+    desc:     "interactive little flash curiosities. one of my core memories of elementary school computer lab!"}

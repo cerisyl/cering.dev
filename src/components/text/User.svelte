@@ -5,6 +5,7 @@
   const users = {
     "mangoafterdawn": {color: "#ccea4e", link: "https://mangoafterdawn.bsky.social"},
     "sorae":          {color: "#8b96e9", link: "https://soraeee.bsky.social"},
+    "som1sezhi":      {color: "#6acad1", link: "https://github.com/som1sezhi"}
   }
 
   const style = `

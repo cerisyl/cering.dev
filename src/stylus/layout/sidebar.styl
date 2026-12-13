@@ -1,6 +1,32 @@
 nav-header()
-  specify(7px, neutral-1)
-  letter-spacing 5px
+  extended(7px, neutral-1, 300)
+  letter-spacing 4px
+  +laptop()
+    text-align right
+
+hover-highlight(col=accent)
+  position relative
+  &::after
+    content ''
+    position absolute
+    width 0%
+    height 100%
+    bottom 1px
+    left 0px
+    background-color col
+    animate(width, 0.2s, expo-out)
+    border-radius 2px
+    z-index -1
+  &:hover, &:focus
+    color lite
+    &::after
+      width 100%
+  +laptop()
+    &::after
+      left unset
+      right 0%
+    &:hover::after, &:focus::after
+      right 0%
 
 .nav
   grid(0,1, 1,2)
@@ -27,7 +53,7 @@ nav-header()
       z-index 0
     &-side
       position relative
-      stretch(14px, accent)
+      extended(12px, accent, 700)
       margin-bottom 0px
       writing-mode sideways-lr
       text-align right
@@ -47,13 +73,20 @@ nav-header()
       border-radius 2px
       hover-highlight()
       animate(color, 0.1s, expo-out)
-      &:hover .nav-chip,
-      &:focus .nav-chip,
-      &-active .nav-chip,
+      &::before
+        content '◤'
+        mono(8px, dark)
+        position relative
+        top -6px
+        margin-right 3px
+        animate(color, 0.1s, expo-out)
+      &:hover::before,
+      &:focus::before,
+      &-active::before,
         color lite
       &:hover .nav-attn,
       &:focus .nav-attn,
-      &-active .nav-chip
+      &-active::before
         color #bdb6de
   &-attn
     mono(10px, accent, 900, italic)
@@ -61,12 +94,6 @@ nav-header()
     top -4px
     letter-spacing -0.05em
     animate(color, 0.2s, expo-out)
-  &-chip
-    mono(8px, dark)
-    position relative
-    top -6px
-    margin-right 3px
-    animate(color, 0.1s, expo-out)
   &-bottom
     width 100%
   &-webring
@@ -89,3 +116,53 @@ nav-header()
       clip-path polygon(6px 0%, calc(100% - 6px) 0%, 100% 50%, calc(100% - 6px) 100%, 6px 100%, 0px 50%)
       background-color dark
       flex-grow 1
+  +laptop()
+    grid unset
+    position absolute
+    height calc(100dvh - 70px - 35px - 3px)
+    top 70px + 3px
+    right -230px
+    box-shadow -3px 0 3px neutral
+    overflow-x hidden
+    animate(right)
+    z-index 19
+    // display none
+    &-container
+      flex-direction row-reverse
+      margin-left 0
+      margin-right -8px
+    &-section
+      &-icon
+        left -10px
+      &-side
+        writing-mode vertical-lr
+      &-header
+        width 100%
+        margin -3px -8px 4px
+    &-sublinks a
+      text-align right
+      padding 0 4px 1px 0
+      &::before
+        display none
+  +mobile-xl()
+    top 35px + 3px
+    height calc(100dvh - 35px - 3px)
+    &-main
+      gap 4px
+    &-sublinks
+      gap 1px
+      a
+        background-color alpha(dark, 0.05)
+        mono(16px, dark, 700)
+        width 185px
+        padding 4px
+        border-radius 4px
+  +mobile()
+    padding-top calc(min(16px + 25px, 16px + (625px - 125dvw) / 7))
+
+  &-open
+    +laptop()
+      &.nav
+        right 0px
+    &-header
+      transform scale(1.75)

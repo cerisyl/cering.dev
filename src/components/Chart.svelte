@@ -75,16 +75,21 @@
     curDiff = slot;
     [curChart] = charts.filter(x => x.slot === curDiff);
     curDetail = getDetail(curChart);
-    console.log(curBpm)
     curBpm = getBpm(song, curChart);
-    console.log(curBpm)
   }
+
+  // binding to width
+  let titleWidth  = $state(0);
+  let windowWidth = $state(0);
+  let clearance = $derived(windowWidth - 76 - titleWidth);
 
   // handle card flips
   let isFlipped = $state(false);
   const toggleFlip = () => { isFlipped = true };
 
 </script>
+
+<svelte:window bind:innerWidth={windowWidth}/>
 
 <div class="chart">
   <div class="chart-card" class:chart-card-flipped={isFlipped}>
@@ -105,7 +110,10 @@
         {/each}
       </div>
       <p class="chart-artist">{artist}</p>
-      <p class="chart-title">{title} <span class="chart-subtitle">{subtitle}</span></p>
+      <p class="chart-title" bind:clientWidth={titleWidth} class:text-cutoff={clearance < 0}
+      style:mask-image={clearance < 0 ? `linear-gradient(90deg, #f0f0f0 ${windowWidth-76}px, transparent ${windowWidth-56}px)` : ""}>
+        {title} <span class="chart-subtitle">{subtitle}</span>
+      </p>
       {#key curDetail}
         {#if preferDesc}
           <p class="chart-desc">{curDetail}</p>

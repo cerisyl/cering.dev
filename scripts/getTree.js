@@ -23,6 +23,7 @@ const tree = {
     }},
     misc: { noPath: true, children: {
       about: {},
+      bookmarks: {},
       friends: {},
       resume: {},
       support: {},

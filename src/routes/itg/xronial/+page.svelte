@@ -68,7 +68,7 @@
   <enhanced:img class="itg-logo" src={PackLogo} alt="Xronial Xyzygy"/>
 </div>
 
-<div class="spacer2x gaps-32">
+<div class="actions-spread spacer2x">
   <Action href="https://github.com/cerisyl/itg-releases/raw/main/packs/Xronial%20Xyzygy.zip" text="download" icon=""/>
   <Action href="https://www.dropbox.com/scl/fi/zt2t93au2q9t75tklmobc/Xronial-Xyzygy.zip?rlkey=mkj0c9h9np0cszi93ynlwu9f3&st=dbvur9l5&dl=1" text="mirror 1" icon=""/>
   <Action href="https://drive.google.com/file/d/1-TNMaF5DcEdnHZOhlRKW_UuF-JlUceed/view?usp=sharing" text="mirror 2" icon=""/>
@@ -93,7 +93,7 @@
 <div class="itg">
   <div class="gaps-space">
     <div><!----></div>
-    <div class="gaps-16">
+    <div class="togglebar-outer">
       <p class="togglebar-label">sort by</p>
       <div class="togglebar">
         <button onclick={() => {sortData("bpm")}} class:togglebar-on={sortMode === "bpm"} class="togglebar-first">bpm</button>

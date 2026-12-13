@@ -13,7 +13,7 @@
 </script>
 
 <svelte:head>
-  <Meta title="tree" desc='the site map of cering.dev'/>
+  <Meta noindex title="tree" desc='the site map of cering.dev'/>
 </svelte:head>
 
 <div class="tree">

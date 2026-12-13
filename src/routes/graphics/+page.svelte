@@ -3,9 +3,9 @@
 	import GreebleBlock from 'components/greebles/Block.svelte';
 	import Action from 'components/Action.svelte';
 	import ImageModal from 'components/ImageModal.svelte';
-  import Masonry from 'svelte-masonry';
+	import { Masonry } from 'svelte-widgets';
+    import { uiState } from 'src/lib/shared.svelte';
 
-	let refreshLayout;
 	let images = [
 		{preview: "future-esoterica", title: "Future Esoterica", year: "2023", desc: "jacket art"},
 		{preview: "breathe-in", title: "Breathe In", year: "2023", desc: "game graphic"},
@@ -35,28 +35,16 @@
 		{preview: "lux", title: "LUX MORTIS", year: "2022", desc: "game graphic"},
 		{preview: "synchro", title: "Synchronization", year: "2022", desc: "game graphic"},
 		{preview: "iphaeneheme", title: "iphaeneheme", year: "2022", desc: "digital artwork"},
-	];
+	]
 	images.forEach((image, i) => {
+		images[i].id = i;
 		images[i].source = `/img/graphics/${image.preview}.png`;
 		images[i].caption = `<span class="masonry-info-title">${image.title}</span> (${image.year}), ${image.desc}`;
+		images[i].alt = `${image.title}. ${image.year}, ${image.desc}`;
 	});
 
-	let hideModal = $state(true);
-	let modalIndex = $state(0)
-
-	const createModal = i => {
-		modalIndex = i;
-		hideModal = false;
-	};
-  const onKeyDown = e => {
-		if (e.key === "Escape") {
-			hideModal = true;
-		};
-  };
-
+	let modalComponent = $state();
 </script>
-
-<svelte:window on:keydown|preventDefault={onKeyDown} />
 
 <svelte:head>
   <Meta title="graphics" desc='graphic design work by CERiNG'/>
@@ -65,24 +53,24 @@
 <GreebleBlock text="gfx"/>
 
 <h1 class="h1-img">
-	<img src="/img/headers/graphics.png" alt="Graphics">
+	<img src="/img/headers/graphics.png" alt="graphics">
 </h1>
 
-<Masonry items={images} gridGap={'16px'} colWidth={'calc(33% - 16px * 3/4)'} bind:refreshLayout={refreshLayout}>
-  {#each images as image, i}
-    <button href="/" class="masonry-object" onclick={() => {createModal(i)}}>
-			<img class="masonry-img" src={`/img/graphics/lq/${image.preview}.webp`} alt={image.alt} onload={refreshLayout}/>
+<Masonry items={images} order={"row-first"} min_col_width={230} gap={16} animate={false}>
+  {#snippet children({ item })}
+    <button href="/" class="masonry-object" onclick={() => modalComponent.toggleModal(item.id)}>
+			<img class="masonry-img" src={`/img/graphics/lq/${item.preview}.webp`} alt={item.alt}/>
 			<div class="masonry-info">
-				<p class="masonry-info-main"><span class="masonry-info-title">{image.title}</span> ({image.year})</p>
-				<p class="masonry-info-desc">{image.desc}</p>
+				<p class="masonry-info-main"><span class="masonry-info-title">{item.title}</span> ({item.year})</p>
+				<p class="masonry-info-desc">{item.desc}</p>
 			</div>
 		</button>
-  {/each}
+  {/snippet}
 </Masonry>
+
+<ImageModal {images} bind:this={modalComponent}/>
 
 <!-- <div class="actions-right">
 	<p class="large spacer0">like what you see?</p>
 	<Action href="/commissions" text="commissions" icon="" external={false}/>
 </div> -->
-
-<ImageModal {images} bind:index={modalIndex} bind:hidden={hideModal}/>

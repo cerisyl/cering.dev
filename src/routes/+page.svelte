@@ -13,7 +13,7 @@
 
 <div class="home-heroes">
   <div class="home-heroes-main">
-    <p>what's new?</p>
+    <p>what’s new?</p>
     <BlockLink classes={["hero-withside"]} href="/itg/streams2">
       <img src="/img/hero/home-main.png" alt="CERiSTREAMS 2 is out now!">
     </BlockLink>

@@ -2,7 +2,7 @@ fsize = 70px
 
 .footer
   grid(1,2, 2,1)
-  z-index 20
+  z-index 15
   flex(row, nowrap, flex-end, center)
   padding 8px 16px
   background-color accent
@@ -37,7 +37,7 @@ fsize = 70px
     color lite
   &-shouts
     flex(row, nowrap, start, center, 8px)
-    specify(7px, lite)
+    extended(7px, lite)
     letter-spacing 2px
     margin-left 1px
     margin-top 2px
@@ -50,8 +50,19 @@ fsize = 70px
     outline 1px solid accent-dark
     border-radius 1px
     line-height 0
-    cursor pointer
     hover-filter()
+  +mobile-xl()
+    grid unset
+    bottom unset
+    position static
+    height fsize
+    margin-top 0px
+    outline 2px solid lite
+    &-bg
+      display none
+    &-inner
+      position relative
+      padding 16px 8px
 
 .socials
   flex(row, nowrap, center, center, gap: 2px)
@@ -68,3 +79,5 @@ fsize = 70px
     margin 2px
     &:hover
       background mix(accent, dark, 75%)
+  +mobile-xl()
+    display none

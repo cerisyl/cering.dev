@@ -3,39 +3,64 @@
 card-width          = 700px
 card-height         = 400px
 card-transform-pre  = "perspective(1920px) rotateY(360deg) translate(-210px, -120px)"
-card-transform      = "perspective(1920px) rotateY(0deg) translate(18px, -50px) scale(1.05)"
+card-transform      = "perspective(1920px) rotateY(0deg) translate(18px, -50px)"
 
 card-size()
   width card-width
   height card-height
+  +mobile-xl()
+    width 75dvw
+    height auto
+  +mobile()
+    width calc(100dvw - 48px)
 
 card-props()
   card-size()
   position absolute
 
-.abouttray
-  width "calc(%s / 2.5 + 2px)" % card-width
-  height "calc(%s / 2.5 + 1px)" % card-height
-  margin-bottom 72px
-  margin-right 16px
-  position relative
-  float left
-  border-radius 4px 4px 0 0
-  background-color neutral
-  &-caption
-    text(12px, neutral-2)
-    background-color lite-color
-    border 1px solid neutral
-    padding 6px
-    border-radius 0 0 4px 4px
-    text-align right
-    margin-bottom 0
+.about
+  &-first
+    flex(row, nowrap, stretch, stretch)
+    +mobile-xl()
+      flex-direction column
+  &-tray
+    min-width "calc(%s / 2.5 + 2px)" % card-width
+    height "calc(%s / 2.5 + 1px)" % card-height
+    margin-right 16px
     position relative
-    top (card-height / 2.5)
+    float left
+    border-radius 4px 4px 0 0
+    background-color neutral
+    &-caption
+      text(12px, neutral-2)
+      background-color lite-color
+      border 1px solid neutral
+      padding 6px
+      border-radius 0 0 4px 4px
+      text-align right
+      margin-bottom 0
+      position relative
+      top (card-height / 2.5)
+    +mobile-xl()
+      width calc(75dvw + 2px)
+      height calc(75dvw * (4/7))
+      margin 0 auto 48px
+      &-caption
+        top calc(75dvw * (4/7))
+      &-instruct
+        display none
+    +mobile()
+      min-width calc((100dvw - 48px) + 2px)
+      height calc((100dvw - 48px) * (4/7))
+      &-caption
+        font-size 14px
+        top calc((100dvw - 48px) * (4/7))
 
 .id
   position relative
-  z-index 40
+  z-index 1
+  &:has(.id-card-active)
+    z-index 40
   &-cont
     &-pitch
       animate(transform, 2s, expo-out)
@@ -60,14 +85,13 @@ card-props()
         translate(15px, -15px) + rotateX(-5deg) + rotateY(-5deg))
       box-shadow 0 0 16px 1px dark
     &-active
-      transform unquote(card-transform)
+      transform unquote(card-transform + scale(1.05))
       box-shadow 0 0 16px 4px alpha(accent, 0.5)
       .id-card-sec
         opacity 0.5
     &-front, &-back, &-sec
-      card-size()
+      card-props()
       display block
-      position absolute
       border-radius 16px
       image-rendering smooth
       backface-visibility hidden
@@ -89,12 +113,31 @@ card-props()
       position absolute
       left 0
       top 0
-      background radial-gradient(circle, \
-        #ffffff00 0%,  _blue 35%, _purple 40%, _orange 50%, _red 60%, \
-        #ffffff00 75%, _green 85%, #ffffff00 100%)
+      background radial-gradient(circle, #ffffff00 0%,  _blue 35%, _purple 40%, _orange 50%, _red 60%, #ffffff00 75%, _green 85%, #ffffff00 100%)
       background-size 1000px 700px
       animation holo 8s ease-in-out infinite
       animate(opacity, 1s, ease-in-out)
+  +tablet()
+    &-card-active
+        left calc(43dvw - 340px)
+        transform unquote(card-transform + scale(0.8))
+  +mobile-xl()
+    transform unset
+    &-card
+      transform unset
+      cursor unset
+      border-radius 8px
+      left calc(12.5dvw - 24px)
+      &-front
+        border-radius 8px
+      &-back, &-sec
+        display none
+      &:hover:not(.id-card-active)
+        transform unset
+        box-shadow unset
+    +mobile()
+      &-card
+        left 1px
 
 @keyframes waveX
 	0%

@@ -13,19 +13,19 @@
 		<img src="/img/headers/njsrt.png" alt="njsrt">
 	</h1>
 
-	<div class="double spacer">
-		<div class="double-left grow-3">
-			<iframe class="itg-embed" title="NJSRT1 - Ghost in the Machine" src="https://www.youtube.com/embed/RA-u4K1xUgw?modestbranding=0&rel=0" frameborder="0" scrolling="no" allowfullscreen></iframe>
-		</div>
-		<div class="double-right">
-			<div class="actions-side">
+	<div class="itg-preview">
+		<iframe class="itg-preview-embed" title="NJSRT1 - Ghost in the Machine" src="https://www.youtube.com/embed/RA-u4K1xUgw?modestbranding=0&rel=0" frameborder="0" scrolling="no" allowfullscreen></iframe>
+		<div class="itg-preview-other">
+			<div class="actions-right">
 				<Action href="https://github.com/cerisyl/mod-releases/raw/main/packs/NJSRT1.zip" text="download" icon=""/>
 				<Action href="https://www.dropbox.com/scl/fi/vhsix5scht8e8udzsayfj/NJSRT1.zip?rlkey=3enxnwbaprrw6iqac85cacyvn&st=7vkkoadg&dl=1" text="mirror 1" icon=""/>
 				<Action href="https://drive.google.com/file/d/1-KFO0FleD637SAwZchfdYoWVl-Se_1TH/view?usp=sharing" text="mirror 2" icon=""/>
 			</div>
-			<p class="njsrt-text right spacer0">premiered <b>01 Dec 2018</b></p>
-			<p class="njsrt-text right spacer0">released <b>25 Dec 2018</b></p>
-			<p class="right"><span class="comment">requires <Link external href="https://www.noti.tg/">NotITG v3.1+</Link></span></p>
+			<div class="itg-preview-meta">
+				<p class="njsrt-text right spacer0">premiered <b>01 Dec 2018</b></p>
+				<p class="njsrt-text right spacer0">released <b>25 Dec 2018</b></p>
+				<p class="right"><span class="comment">requires <Link external href="https://www.noti.tg/">NotITG v3.1+</Link></span></p>
+			</div>
 		</div>
 	</div>
 

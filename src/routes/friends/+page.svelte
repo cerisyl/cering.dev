@@ -1,10 +1,12 @@
 <script lang="js">
 	import Meta from 'components/layout/Meta.svelte';
 	import GreebleBlock from 'components/greebles/Block.svelte';
+	import GreebleLine from 'components/greebles/Line.svelte';
   import WebBadge from 'components/WebBadge.svelte';
   import Friend from 'components/pages/Friend.svelte';
   import data from 'src/data/badges.yaml';
 	import Link from 'components/text/Link.svelte';
+	import { Masonry } from 'svelte-widgets';
   import { audio, playSound } from "src/routes/sfx.svelte";
 
   // badge copying
@@ -19,10 +21,13 @@
       tooltipText = "click to copy me!";
     }, 100);
   };
+
+  // for masonry
+  data.misc.forEach((x,i) => data.misc[i].id = i);
 </script>
 
 <svelte:head>
-  <Meta title="friends" desc='friends and interesting finds from across the internet'/>
+  <Meta title="friends" desc='friends, projects, and badges from across the internet'/>
 </svelte:head>
 
 <GreebleBlock text="friends"/>
@@ -61,15 +66,14 @@ here are a couple of friends, projects, and other curosities that i really like!
 <p>interests, tools, and cliques!</p>
 
 <div class="btncollection">
+  <Masonry class="btncollection-all" items={data.misc} order={"row-first"} min_col_width={88} gap={4} animate={false}>
+    {#snippet children({ item })}
+      <WebBadge {...item}/>
+    {/snippet}
+  </Masonry>
+  <GreebleLine noMargin text="buttons by me"/>
   <div class="btncollection-mine">
-    <p class="btncollection-mine-head">customs</p>
-    <p class="btncollection-mine-text">buttons by me!</p>
     {#each data.mine as button}
-      <WebBadge {...button}/>
-    {/each}
-  </div>
-    <div class="btncollection-all">
-    {#each data.misc as button}
       <WebBadge {...button}/>
     {/each}
   </div>

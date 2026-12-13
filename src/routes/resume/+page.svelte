@@ -54,7 +54,7 @@
 </script>
 
 <svelte:head>
-  <Meta title="resume" desc='a multidisciplinary it specialist, programmer, and designer with nearly a decade of experience'/>
+  <Meta noindex title="resume" desc='ceri enn, a multidisciplinary it specialist, programmer, and designer with nearly a decade of experience'/>
 </svelte:head>
 
 <GreebleBlock text="resume"/>

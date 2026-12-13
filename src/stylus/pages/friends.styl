@@ -19,11 +19,26 @@
     line-height 0
     border-radius 1px
     outline 2px solid accent-dark
-    cursor pointer
     hover-filter()
     img
       width 176px
       image-rendering crisp-edges
+  +tablet()
+    &-arrow
+      font-size calc(24dvw - 128px)
+  +mobile-xl()
+    flex(column, nowrap, center, center, 16px)
+    &-call-head
+      margin-bottom -8px
+      text-align center
+    &-call-text
+      text-align center
+    &-arrow
+      display none
+  +mobile()
+    padding 16px
+    &-btn img
+      width 264px
 
 .friend
   flex(row-reverse, nowrap, start, center, 16px)
@@ -41,10 +56,19 @@
   img
     width 176px
     image-rendering crisp-edges
+  +mobile()
+    flex(column-reverse, nowrap, start, center, 8px)
+    padding 16px
+    &-desc h3
+      display none
+    img
+      width 264px
 
 .btncollection
-  flex(row, nowrap, start, stretch, 8px)
+  flex(column, nowrap, start, start, 8px)
   margin-bottom 16px
+  &-mine
+    flex(row, wrap, start, center, 5px)
   a
     line-height 0
   img
@@ -54,28 +78,3 @@
     &:hover
       filter brightness(110%) saturate(150%)
       transform scale(13/11)
-  &-mine
-    flex(column, nowrap, start, stretch, 8px)
-    background-color lite-color
-    padding 16px 32px
-    border-radius 4px
-    position relative
-    border 1px solid accent
-    overflow hidden
-    &-head
-      helv(26px, accent)
-      position absolute
-      margin-bottom 0
-      bottom -12px
-      left -4px
-      user-select none
-    &-text
-      text(12px, accent,, italic)
-      position absolute
-      margin-bottom 0
-      right 2px
-      bottom 14px
-      user-select none
-  &-all
-    flex(row, wrap, right, center, 8px)
-    width calc((88px + 8px) * 6)

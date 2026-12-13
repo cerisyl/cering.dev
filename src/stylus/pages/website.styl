@@ -1,5 +1,5 @@
 .website
-  flex(column, nowrap, start, gap: 16px)
+  flex(row, nowrap, space-between, start, gap: 16px)
   margin-bottom 32px
   &-header
     margin-right 8px
@@ -7,8 +7,21 @@
   &-top
     flex(row, nowrap, start, center, gap: 16px)
     margin-bottom 8px
+  &-langs
+    flex(row, nowrap, start, center, gap: 16px)
   &-actions
     flex(align: start, x-align: center, gap: 16px)
   &-img
-    width 100%
+    width 50%
+    height auto
     border-radius 4px
+    border 1px solid neutral
+  &-about
+    width 50%
+  +mobile-xl()
+    flex(column, nowrap, start, start, 16px)
+    &-top
+      flex(column, nowrap, start, start, 4px)
+      margin-bottom 16px
+    &-img, &-about
+      width 100%

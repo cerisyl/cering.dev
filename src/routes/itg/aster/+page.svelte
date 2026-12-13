@@ -23,7 +23,7 @@
 		<img src="/img/headers/aster.png" alt="Aster's Astral Adventure">
 	</h1>
 
-	<div class="spacer gaps-32">
+	<div class="actions-spread">
 		<Action href="https://github.com/cerisyl/mod-releases/raw/main/packs/Aster's%20Astral%20Adventure.zip" text="download" icon=""/>
 		<Action href="https://www.dropbox.com/scl/fi/rdu8xtm5vadp7r7onx75h/Aster-s-Astral-Adventure.zip?rlkey=pq7as7kqfaalmvpj0yjcw8exn&st=4q6xawwu&dl=0" text="mirror 1" icon=""/>
 		<Action href="https://drive.google.com/file/d/1-0XR3tHF53OVDkzzEHwSuN0JagyEjt7J/view?usp=sharing" text="mirror 2" icon=""/>

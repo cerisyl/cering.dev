@@ -1,0 +1,43 @@
+.bookmark
+  flex(row, nowrap, center, stretch)
+  font-size 14px
+  line-height 18px
+  &:hover
+    hover-color(alpha(accent, 0.2))
+  &-section
+    margin-bottom 16px
+    border-radius 4px
+    border 1px solid neutral-1
+    background-color lite-color
+  &-wrapper
+    margin-bottom 0
+  &-wrapper
+    border-bottom 1px dotted neutral
+    &:nth-child(even)
+      background-color unquote("color-mix(in oklab, %s 80%, %s 10%)" % (lite-color neutral))
+    &:last-child
+      border-bottom none
+  &-title
+    display inline-block
+    min-width 172px
+    width 172px
+    padding 4px 8px
+    text-align right
+    text-wrap balance
+    border-radius 4px 0 0 4px
+    color dark
+    &-outer
+      flex(column, align: center)
+      background url("/img/dither.png")
+      image-rendering pixelated
+      border-right 1px dotted neutral-1
+  &-icon
+    position relative
+    width 16px
+    top 3px
+    margin-right 2px
+  &-desc
+    padding 4px 8px
+    flex-grow 1
+    text(14px, dark, normal)
+    align-self center

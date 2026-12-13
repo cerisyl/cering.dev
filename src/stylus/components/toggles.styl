@@ -3,8 +3,6 @@ toggle()
   background-color lite
   text-align center
   sub(16px, dark, bold)
-  user-select none
-  cursor pointer
   padding 4px 16px
   border-radius 4px
 
@@ -23,6 +21,10 @@ toggle()
   flex()
   outline 1px solid dark
   border-radius 4px
+  &-outer
+    flex(row, nowrap, center, center, 16px)
+    +mobile()
+      flex(column, nowrap, right, end, 4px)
   &-label
     sub(16px, dark, bold)
     margin-bottom 0

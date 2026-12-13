@@ -24,6 +24,12 @@ image:
   width:  64
   height: 64
 item:
+  - title:        mobile support! bookmarks!
+    link:         https://cering.dev/bookmarks
+    pubDate:      Sun, 13 Dec 2026 16:40:00 CST
+    version:      v2.2
+    description:  hihi! i went through my stylesheets and got everything nice and responsive for small/mobile screen support. there are a few weird artifacts left to clean, which will likely get patched closer to the end of the year. also, there is now a <a href="https://cering.dev/bookmarks">bookmarks page</a>, which has links to a bunch of tools and resources i want to share with you all. take care for now, happy holidays!
+    ceri:tags:    site
   - title:        new pages!!
     link:         https://cering.dev/about
     pubDate:      Fri, 27 Nov 2026 17:00:00 CST

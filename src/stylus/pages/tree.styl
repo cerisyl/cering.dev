@@ -13,16 +13,24 @@
   &-start
     mono(14px, neutral, 900)
     margin-bottom 3px
-  &-entry
-    mono(14px, neutral, 400)
-    white-space pre-wrap
-    margin-bottom 3px
   &-green
     color _green
+  &-entry
+    mono(14px, neutral, 400)
+    margin-bottom 3px
+  &-files, &-size, &-mtime, &-indent
+    white-space pre-wrap
   &-owner
     color _purple
   &-indent
     color lite
+  +mobile-xl()
+    &-start
+      font-size 18px
+    &-entry
+      font-size 18px
+    &-perms, &-files, &-owner, &-size, &-mtime
+      display none
 
 span.tree-name
   color accent

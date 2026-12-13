@@ -4,6 +4,7 @@
   import { onMount } from 'svelte';
   import { afterNavigate } from '$app/navigation';
   import { fly } from 'svelte/transition';
+  import { uiState } from '$lib/shared.svelte.js';
 
   // Titles
   const _titles = [
@@ -26,7 +27,7 @@
     "coffee addict",
   ];
 
-  // Shuffle
+  // Shuffle titles
   let titles;
   const maxTitles = _titles.length - 1;
   const getTitles = () => {
@@ -53,7 +54,13 @@
     await setTimeout(updateTitle, 8500);
   }
 
-  // Battery icon
+  // Sidebar state
+  const toggleSidebar = () => {
+    uiState.navOpen = !(uiState.navOpen);
+    uiState.frozen = uiState.navOpen;
+  };
+
+  /* // Battery icon
   let battery;
   const bats = {
     day:  ['󰁹','󰂂','󰂁','󰂀','󰁿','󰁾','󰁽','󰁼'],
@@ -71,7 +78,7 @@
     const iadd = ampm === "PM" && hour !== 12 ? 12 : 0;
     const i = Math.floor((hour + iadd - 8) / 2);
     battery = bats.day[i];
-  }
+  } */
 </script>
 
 <header class="header">
@@ -83,22 +90,23 @@
           <span class="logo-title-inner"
             in:fly={{ y: 4, duration: 400 }}
             out:fly={{ y: -4, duration: 400 }}
-            on:introend={handleAwait}>
+            onintroend={handleAwait}>
             {titles[curTitle]}
           </span>
         {/if}
       </p>
     </Link>
   </div>
+  <div class="header-bg"></div>
   <div class="header-end">
-    <!-- <span>󱚻&nbsp;</span>
-    <span>󰒢&nbsp;</span>
-    <span>{battery}&nbsp;</span> -->
     <span>󰖰</span>
     <span>󱎘</span>
   </div>
+  <button onclick={toggleSidebar} class="header-end-mobile" class:nav-open-header={uiState.navOpen}>
+    󰍜
+  </button>
   <div class="header-bottom">
-  <p>microbrowser system status :: offline</p>
+    <p>microbrowser system status :: offline</p>
     <!--
     <p>microbrowser online | select a theme</p>
     <p>theme</p>

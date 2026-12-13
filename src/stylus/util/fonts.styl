@@ -20,9 +20,8 @@ load-font("JetBrains Mono", "JetBrainsMNF-Bold", 700)
 load-font("JetBrains Mono", "JetBrainsMNF-BoldItalic", 700, italic)
 
 load-font("Helvetica83", "HelveticaNeueLT83-BoldItalic")
-load-font("Specify", "SpecifyExExp")
-load-font("Specify", "SpecifyExExp-Bold", bold)
-load-font("Stretch Pro", "stretchpro")
+load-font("Otoiwo Grotesk", "OtoiwoGrotesk_400", 400)
+load-font("Otoiwo Grotesk", "OtoiwoGrotesk_700", 700)\
 
 
 head(sz, c=white, w=400, st=normal)
@@ -30,7 +29,7 @@ head(sz, c=white, w=400, st=normal)
   color c
   font-weight w
   font-style st
-  letter-spacing -0.04em
+  letter-spacing -0.03em
   font-feature-settings 'case' 1, 'ss01' 1, 'ss03' 1
 
 sub(sz, c=white, w=400, st=normal)
@@ -58,16 +57,10 @@ helv(sz, c=white)
   font sz "Helvetica83", sans-serif
   color c
 
-specify(sz, c=white, w=400)
-  font sz "Specify", sans-serif
+extended(sz, c=white, w=400)
+  font sz "Otoiwo Grotesk", sans-serif
   color c
   font-weight w
-
-stretch(sz, c=white, w=400)
-  font sz "Stretch Pro", sans-serif
-  color c
-  font-weight w
-  line-height sz*1.3
 
 //itg
 load-font("Mega", "mega")

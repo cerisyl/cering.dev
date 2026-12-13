@@ -1,18 +1,10 @@
 <script lang="js">
   import SidebarSection from "./SidebarSection.svelte";
   import Webring from "./Webring.svelte";
-  // import WebBadge from 'components/WebBadge.svelte';
-  // import data from 'src/data/badges.yaml';
-
-  // let button;
-  // const loadRandomBadge = () => {
-  //   const dataMerged = [...data.mine, ...data.misc];
-  //   button = dataMerged[Math.floor(Math.random() * dataMerged.length)];
-  // }
-
+  import { uiState } from '$lib/shared.svelte.js';
 </script>
 
-<nav class="nav">
+<nav class="nav" class:nav-open={uiState.navOpen}>
 
   <div class="nav-main">
     <SidebarSection title="itg content" icon="󰊖" links={[
@@ -61,10 +53,11 @@
     ]}/> -->
 
     <SidebarSection title="misc" icon="" links={[
-      {name: "about",         href: "/about"},
-      {name: "friends",   href: "/friends"},
-      // {name: "history",   href: "/history"},
-      {name: "support",   href: "/support"},
+      {name: "about",       href: "/about"},
+      {name: "bookmarks",   href: "/bookmarks"},
+      {name: "friends",     href: "/friends"},
+      // {name: "history",     href: "/history"},
+      {name: "support",     href: "/support"},
     ]}/>
 
   </div>

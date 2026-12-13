@@ -39,5 +39,19 @@ action()
     flex(column, nowrap, center, stretch, 8px)
     margin-bottom 16px
   &-right
-    flex(column, nowrap, right, end)
+    flex(column, nowrap, right, stretch, 12px)
     margin-bottom 16px
+    .action
+      width 100%
+      max-width 300px
+      align-self center
+  &-spread
+    flex(row, nowrap, center, center, 24px)
+    margin-bottom 16px
+    .action
+      align-self center
+    +mobile-xl()
+      flex(column, nowrap, center, center, 12px)
+      .action
+        width 100%
+        max-width 300px

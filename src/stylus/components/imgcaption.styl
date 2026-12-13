@@ -2,6 +2,12 @@ $figure-props()
   width 38%
   border-radius 4px
   border 1px solid neutral
+  +tablet()
+    width clamp(35dvw, calc(675px - 50dvw), 50dvw)
+  +mobile()
+    width 100%
+    margin-bottom 16px
+
 .figure
   &-left
     $figure-props()
@@ -19,6 +25,7 @@ $figure-props()
     background-color lite-color
     padding 6px
     border-radius 0 0 4px 4px
+    border-top 1px solid neutral
     text-align right
     margin-top -4px
     margin-bottom 0
@@ -26,3 +33,6 @@ $figure-props()
     width 100%
     text-align justify
     text-align-last right
+    +mobile()
+      font-size 14px
+      padding 8px

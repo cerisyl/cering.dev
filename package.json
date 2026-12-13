@@ -1,6 +1,6 @@
 {
 	"name": "cering-dev",
-	"version": "0.0.1",
+	"version": "2.2",
 	"devDependencies": {
 		"@modyfi/vite-plugin-yaml": "^1.1.1",
 		"@sveltejs/adapter-static": "^3.0.10",
@@ -13,7 +13,7 @@
 		"svelte": "^5.43.8",
 		"svelte-check": "^4.3.4",
 		"svelte-macy": "^1.2.1",
-		"svelte-masonry": "^0.1.5",
+		"svelte-widgets": "^1.12.0",
 		"typescript": "^5.9.3",
 		"vite": "^7.2.2",
 		"vite-plugin-svgr": "^4.5.0",

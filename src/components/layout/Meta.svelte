@@ -10,7 +10,7 @@
 {#if noindex}
   <meta name="robots" content="noindex, nofollow"/>
 {:else}
-  <meta name="robots" content="index, nofollow"/>
+  <meta name="robots" content="index, follow"/>
 {/if}
 {#if process.env.NODE_ENV === 'production'}
   <script defer src="https://us.umami.is/script.js" data-website-id="a12c2cdf-3c43-47e3-a089-8daf4adb09f4"></script>
